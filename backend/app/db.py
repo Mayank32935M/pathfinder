@@ -1,12 +1,18 @@
 import sqlite3
 from contextlib import contextmanager
+import threading
 from typing import Iterator
 
 from app.config import settings
 
+_init_lock = threading.Lock()
+_initialized = False
+
 
 def init_db() -> None:
     """Create SQLite tables if they do not yet exist."""
+    global _initialized
+    settings.DB_PATH.parent.mkdir(parents=True, exist_ok=True)
     with sqlite3.connect(settings.DB_PATH) as conn:
         conn.execute("PRAGMA journal_mode=WAL;")
         conn.executescript(
@@ -103,10 +109,15 @@ def init_db() -> None:
             """
         )
         conn.commit()
+    _initialized = True
 
 
 @contextmanager
 def get_db() -> Iterator[sqlite3.Connection]:
+    if not _initialized:
+        with _init_lock:
+            if not _initialized:
+                init_db()
     conn = sqlite3.connect(settings.DB_PATH, check_same_thread=False)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON;")
