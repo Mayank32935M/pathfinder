@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "aerospace-engineer",
+    "title": "Aerospace Engineer",
+    "category": "Science & Technology",
+    "short_description": "Design, test, and simulate aircraft, satellites, propulsion systems, and spacecraft.",
+    "overview": "Aerospace engineers apply fluid dynamics, structural mechanics, avionics, and materials science to build safer aircraft, launch vehicles, and autonomous drones.",
+    "day_to_day": [
+      "Run CAD and computational fluid dynamics (CFD) simulations for airframes or propulsion parts",
+      "Analyze wind-tunnel or flight-test telemetry data with cross-functional teams",
+      "Collaborate with avionics, software, and manufacturing engineers on safety tolerances"
+    ],
+    "required_qualifications": "Class 12 with Physics, Chemistry, and Mathematics (PCM), followed by B.Tech / B.E. in Aerospace or Mechanical Engineering.",
+    "relevant_subjects": ["Physics", "Mathematics", "Chemistry", "Computer Science"],
+    "stream_compatibility": {
+      "primary": ["Science (PCM)", "Science (PCMB)"],
+      "alternative": ["Vocational / Mixed"]
+    },
+    "undergraduate_degrees": [
+      "B.Tech in Aerospace Engineering (IITs, IIST Thiruvananthapuram, PEC, MIT Manipal)",
+      "B.Tech in Mechanical Engineering with Aerospace electives"
+    ],
+    "entrance_exams": [
+      "JEE Main & JEE Advanced (for IITs and NITs)",
+      "IIST Admission (via JEE Advanced rank)",
+      "State CETs / Institute-specific entrance tests (BITSAT, VITEEE)"
+    ],
+    "institution_eligibility": "Minimum 60–75% aggregate in Class 12 PCM depending on institute (IITs follow JoSAA 75% / top-20 percentile norms).",
+    "required_skills": ["Applied Calculus & Physics", "CAD & CFD Simulation", "MATLAB / Python", "Systems Thinking"],
+    "specializations": ["Propulsion & Rocketry", "Avionics & Flight Control", "Aerodynamics", "Spacecraft Structures"],
+    "career_opportunities": ["ISRO & Space Centres", "HAL & DRDO", "Private Space Startups (Skyroot, Agnikul)", "Global Aviation OEMs"],
+    "indian_and_global_scope": "Rapidly expanding in India through IN-SPACe private space initiatives alongside established roles at ISRO, HAL, DRDO, and global aerospace suppliers.",
+    "indicative_salary_india": "₹6 LPA – ₹14 LPA at entry/early career in private sector; structured government pay scales at ISRO/DRDO (indicative, varies by role and organization).",
+    "challenges_and_limitations": "Heavy mathematics and physics rigour; core aerospace R&D roles in India can be competitive and sometimes require an M.Tech or specialized projects.",
+    "alternative_entry_routes": "Complete a B.Tech in Mechanical, Electrical, or Computer Science and enter aerospace via GATE Aerospace or avionics/flight-software roles.",
+    "reality_check": [
+      "Aerospace engineering is not just sketching rockets—most day-to-day work involves structural math, thermal analysis, coding simulations, and rigorous safety documentation.",
+      "You do not have to study Aerospace at undergraduate level to work at ISRO or space startups; Mechanical, ECE, and CS graduates are recruited heavily."
+    ],
+    "roadmap": {
+      "Class 9-10": "Build strong intuition in algebra, trigonometry, and mechanics; join science fairs or model-rocketry/drone clubs.",
+      "Class 11-12": "Choose PCM; focus deeply on calculus, rotational mechanics, and basic Python/C programming.",
+      "Undergraduate": "Pursue B.Tech Aerospace or Mechanical, join student satellite/aero-design teams (SAE Aero), and aim for internships at labs or startups."
+    },
+    "interest_tags": ["analytical", "tech_systems", "scientific_curiosity", "hands_on"],
+    "environment": ["Lab & Simulation", "Testing Hangar"],
+    "futureme_scenes": [
+      { "id": "mission_control", "label": "ISRO-style Spacecraft Mission Control", "prompt_hint": "modern aerospace mission control room with telemetry screens and satellite model in the background" },
+      { "id": "wind_tunnel", "label": "Aircraft Design & Wind-Tunnel Lab", "prompt_hint": "bright aerospace engineering lab standing beside a sleek scale aircraft wing prototype and CAD workstation" },
+      { "id": "hangar", "label": "Rocket & Drone Assembly Hangar", "prompt_hint": "clean high-tech aerospace hangar with carbon-fiber drone and propulsion hardware, wearing an engineering jacket and safety badge" }
+    ],
+    "sources": ["AICTE Model Curriculum", "IIST Admissions Guidelines", "National Career Service (NCS)"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "robotics-engineer",
+    "title": "Robotics Engineer",
+    "category": "Science & Technology",
+    "short_description": "Build intelligent machines that sense, plan, and act across factories, hospitals, and homes.",
+    "overview": "Robotics blends mechanical design, embedded electronics, computer vision, and control theory to create autonomous systems.",
+    "day_to_day": [
+      "Prototype mechanical joints, grippers, and sensor mounts",
+      "Write ROS 2 / C++ / Python control loops for navigation and perception",
+      "Debug hardware-software integration issues on physical testbeds"
+    ],
+    "required_qualifications": "Class 12 PCM followed by B.Tech in Robotics & Automation, Mechatronics, ECE, Mechanical, or Computer Science.",
+    "relevant_subjects": ["Physics", "Mathematics", "Computer Science"],
+    "stream_compatibility": {
+      "primary": ["Science (PCM)", "Science (PCMB)"],
+      "alternative": ["Vocational / Mixed"]
+    },
+    "undergraduate_degrees": [
+      "B.Tech in Robotics and Automation / Mechatronics",
+      "B.Tech in ECE, Mechanical, or CSE with robotics specialization"
+    ],
+    "entrance_exams": ["JEE Main / JEE Advanced", "BITSAT", "State Engineering CETs"],
+    "institution_eligibility": "Class 12 with Physics and Mathematics compulsory (Chemistry/CS/Biotech as third science per AICTE norms).",
+    "required_skills": ["Embedded C++ / Python", "Control Systems", "CAD & 3D Printing", "Computer Vision"],
+    "specializations": ["Autonomous Mobile Robots", "Surgical & Medical Robotics", "Industrial Automation", "Humanoid Locomotion"],
+    "career_opportunities": ["Warehouse & Logistics Automation", "Medical Device Firms", "EV & Smart Manufacturing", "Deep-Tech Robotics Startups"],
+    "indian_and_global_scope": "Strong demand across warehouse automation, agri-tech, defence drones, and global research labs.",
+    "indicative_salary_india": "₹6 LPA – ₹16 LPA early career depending on software/AI vs. hardware specialization (indicative).",
+    "challenges_and_limitations": "Requires comfort debugging physical hardware failures alongside software bugs; multidisciplinary breadth takes patience.",
+    "alternative_entry_routes": "Start with Electronics/CS or Mechanical engineering, build open-source ROS projects, and specialize via M.Tech or robotics fellowships.",
+    "reality_check": [
+      "Real robotics involves far more sensor calibration, wiring diagnostics, and edge-case testing than flashy movie robots.",
+      "Software and perception (Python/C++/AI) often form 60–70% of modern robotics jobs."
+    ],
+    "roadmap": {
+      "Class 9-10": "Experiment with Arduino/micro:bit kits, basic circuits, and Scratch/Python.",
+      "Class 11-12": "Take PCM + Computer Science; participate in robotics competitions or build small sensor projects.",
+      "Undergraduate": "Build end-to-end hardware+software prototypes, contribute to Robocon/IEEE teams, and intern in automation startups."
+    },
+    "interest_tags": ["hands_on", "tech_systems", "analytical"],
+    "environment": ["Hardware Lab", "Testing Floor"],
+    "futureme_scenes": [
+      { "id": "robotics_lab", "label": "Autonomous Robotics Lab", "prompt_hint": "modern robotics workshop holding a precision tablet next to an articulated robotic arm prototype on a clean workbench" },
+      { "id": "drone_lab", "label": "Field Autonomous Systems Studio", "prompt_hint": "high-tech engineering studio testing an autonomous rover and LiDAR sensors, wearing smart-casual lab attire" }
+    ],
+    "sources": ["AICTE Engineering Eligibility Handbook", "National Career Service"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ai-researcher",
+    "title": "AI Research Scientist",
+    "category": "Science & Technology",
+    "short_description": "Design machine learning models, reasoning systems, and safe AI applications.",
+    "overview": "AI researchers advance how machines understand language, vision, and complex scientific data, turning mathematics and large-scale computing into reliable tools.",
+    "day_to_day": [
+      "Formulate hypotheses, design neural architectures or evaluation benchmarks",
+      "Write PyTorch/JAX experiments and analyze model failure modes",
+      "Read research papers and collaborate with product or domain scientists"
+    ],
+    "required_qualifications": "Class 12 with Mathematics (PCM or Commerce/Humanities with Math for select B.Sc/BCA programs), followed by B.Tech/B.Sc in CS/AI/Data Science/Mathematics.",
+    "relevant_subjects": ["Mathematics", "Computer Science", "Physics", "Statistics"],
+    "stream_compatibility": {
+      "primary": ["Science (PCM)", "Science (PCMB)"],
+      "alternative": ["Commerce", "Humanities / Arts"]
+    },
+    "undergraduate_degrees": [
+      "B.Tech in Computer Science / Artificial Intelligence & Data Science",
+      "B.Sc (Hons) in Mathematics, Statistics, or Computer Science (e.g., ISI, CMI, Delhi University via CUET)"
+    ],
+    "entrance_exams": ["JEE Main / Advanced", "CUET-UG (for B.Sc CS/Math/Stats)", "ISI / CMI Admission Tests"],
+    "institution_eligibility": "Mathematics in Class 12 is mandatory for nearly all reputable CS, AI, Statistics, and Data Science degrees.",
+    "required_skills": ["Linear Algebra & Probability", "Python & Deep Learning", "Experimental Rigour", "AI Safety & Evaluation"],
+    "specializations": ["Multimodal AI", "AI for Healthcare & Climate", "Reinforcement Learning", "Natural Language Processing"],
+    "career_opportunities": ["AI Research Labs", "Product Tech Companies", "Scientific Computing Institutes", "AI Startups"],
+    "indian_and_global_scope": "Major AI hubs in Bengaluru, Hyderabad, Pune, and global research organizations.",
+    "indicative_salary_india": "₹8 LPA – ₹24+ LPA for strong ML/AI engineers and researchers (indicative).",
+    "challenges_and_limitations": "Fast-moving field requiring continuous reading; pure research roles often favour an M.Tech, MS, or PhD.",
+    "alternative_entry_routes": "Study Mathematics, Statistics, or Physics in B.Sc (accessible even from Commerce/Humanities with Core Math at CUET-participating universities) and transition into ML.",
+    "reality_check": [
+      "AI research is mostly linear algebra, probability, data cleaning, and careful error analysis—not typing magic prompts.",
+      "Understanding why a model fails is just as valuable as training a larger model."
+    ],
+    "roadmap": {
+      "Class 9-10": "Strengthen logical reasoning, functions, graphs, and basic Python.",
+      "Class 11-12": "Keep Mathematics non-negotiable; explore probability and small data science notebooks.",
+      "Undergraduate": "Master CS fundamentals, publish open-source projects or undergraduate research, and learn model evaluation."
+    },
+    "interest_tags": ["analytical", "tech_systems", "scientific_curiosity"],
+    "environment": ["Research Lab", "Tech Studio"],
+    "futureme_scenes": [
+      { "id": "ai_lab", "label": "AI Research Lab", "prompt_hint": "sleek sunlit AI research office with neural network visualizations on a glass whiteboard and dual monitors behind" },
+      { "id": "conference", "label": "Tech Research Symposium", "prompt_hint": "modern research campus atrium wearing smart blazer with a conference badge and notebook" }
+    ],
+    "sources": ["UGC CUET-UG Eligibility Guidelines", "AICTE Model Curriculum for AI & DS"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "renewable-energy-engineer",
+    "title": "Renewable Energy Engineer",
+    "category": "Science & Technology",
+    "short_description": "Design solar microgrids, wind turbines, battery storage, and clean energy systems.",
+    "overview": "Renewable energy engineers help decarbonize power grids by designing efficient solar, wind, green hydrogen, and smart-grid infrastructure.",
+    "day_to_day": [
+      "Model solar/wind power generation yield and battery storage sizing",
+      "Inspect grid integration schematics and energy efficiency audits",
+      "Visit project sites to test inverters, turbines, and power electronics"
+    ],
+    "required_qualifications": "Class 12 PCM followed by B.Tech in Electrical, Mechanical, Energy Engineering, or Chemical Engineering.",
+    "relevant_subjects": ["Physics", "Mathematics", "Chemistry", "Environmental Science"],
+    "stream_compatibility": {
+      "primary": ["Science (PCM)", "Science (PCMB)"],
+      "alternative": []
+    },
+    "undergraduate_degrees": [
+      "B.Tech in Energy Science & Engineering (IIT Bombay, IIT Delhi, etc.)",
+      "B.Tech in Electrical or Mechanical Engineering"
+    ],
+    "entrance_exams": ["JEE Main & Advanced", "State Engineering CETs"],
+    "institution_eligibility": "Class 12 PCM with minimum 60–75% depending on institution.",
+    "required_skills": ["Power Systems", "Thermodynamics", "Energy Modelling Software", "Field Problem Solving"],
+    "specializations": ["Solar PV & Grid Integration", "EV Battery Systems", "Green Hydrogen", "Climate Tech Policy"],
+    "career_opportunities": ["Clean Energy Utilities", "EV & Battery Startups", "Sustainability Consultancies", "National Solar Mission Projects"],
+    "indian_and_global_scope": "India's 500 GW non-fossil fuel target drives sustained demand for grid, storage, and solar engineers.",
+    "indicative_salary_india": "₹5 LPA – ₹12 LPA starting range (indicative).",
+    "challenges_and_limitations": "Combines desk simulation with remote solar/wind field site visits.",
+    "alternative_entry_routes": "Enter via Electrical/Mechanical B.Tech and pursue M.Tech or certifications in Energy Systems.",
+    "reality_check": [
+      "Clean energy isn't just installing solar panels—the toughest challenges are power electronics, grid stability, and battery chemistry."
+    ],
+    "roadmap": {
+      "Class 9-10": "Learn circuits, energy conservation concepts, and basic physics.",
+      "Class 11-12": "Choose PCM; pay close attention to electromagnetism and thermodynamics.",
+      "Undergraduate": "Build solar/EV projects and intern with clean-tech firms."
+    },
+    "interest_tags": ["hands_on", "scientific_curiosity", "tech_systems"],
+    "environment": ["Clean-Tech Field Site", "Energy Lab"],
+    "futureme_scenes": [
+      { "id": "solar_field", "label": "Solar Microgrid Site", "prompt_hint": "clean modern solar energy facility during golden hour, wearing an engineering vest and holding a rugged inspection tablet" },
+      { "id": "battery_lab", "label": "Clean Energy & Grid Lab", "prompt_hint": "bright sustainable energy engineering lab with smart-grid schematics and battery prototypes" }
+    ],
+    "sources": ["AICTE Energy Engineering Syllabus", "MNRE India Initiatives"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "commercial-pilot",
+    "title": "Commercial Pilot",
+    "category": "Science & Technology",
+    "short_description": "Operate commercial aircraft safely across domestic and international air routes.",
+    "overview": "Commercial pilots manage flight planning, meteorology assessment, aircraft systems, navigation, and passenger safety in high-responsibility cockpits.",
+    "day_to_day": [
+      "Review weather charts, fuel calculations, and NOTAMs before departure",
+      "Perform cockpit pre-flight checks and coordinate with Air Traffic Control",
+      "Monitor automated and manual flight systems throughout takeoff, cruise, and landing"
+    ],
+    "required_qualifications": "Class 12 with Physics and Mathematics (PCM or bridge via NIOS if non-PCM), DGCA Class 1 & 2 Medical fitness, and Commercial Pilot Licence (CPL) training.",
+    "relevant_subjects": ["Physics", "Mathematics", "Geography", "English"],
+    "stream_compatibility": {
+      "primary": ["Science (PCM)", "Science (PCMB)"],
+      "alternative": ["Commerce", "Humanities / Arts"]
+    },
+    "undergraduate_degrees": [
+      "CPL Ground School + 200 hours flight training at DGCA-approved Flying Training Organisation (FTO)",
+      "Optional B.Sc in Aviation alongside or after CPL"
+    ],
+    "entrance_exams": [
+      "DGCA CPL Written Examinations (Air Navigation, Meteorology, Air Regulations, Technical)",
+      "Airline Cadet Pilot Programme assessments (IndiGo, Air India)"
+    ],
+    "institution_eligibility": "DGCA mandates 10+2 with Physics and Mathematics (students from Commerce/Humanities can complete Physics & Math through NIOS On-Demand exams). Minimum age 18 for CPL.",
+    "required_skills": ["Spatial Awareness", "Calm Under Pressure", "Meteorology & Navigation", "Crew Communication"],
+    "specializations": ["Commercial Airline First Officer / Captain", "Cargo Aviation", "Flight Instructor", "Emergency Air Ambulance"],
+    "career_opportunities": ["Domestic & International Airlines", "Charter & Cargo Carriers", "Flying Academies"],
+    "indian_and_global_scope": "India is one of the fastest-growing aviation markets globally with major fleet expansions.",
+    "indicative_salary_india": "Varies widely by aircraft type and rank; cadet training requires significant upfront investment before airline placement.",
+    "challenges_and_limitations": "High training cost (₹45–75+ lakhs), strict ongoing medical checks, irregular shift schedules, and cyclical airline hiring.",
+    "alternative_entry_routes": "Non-PCM students can clear Physics & Math via NIOS; another route is Aerospace/Aeronautical Engineering or Indian Air Force via NDA/AFCAT.",
+    "reality_check": [
+      "Flying is deeply procedural and disciplined—you spend as much time studying air regulations, weather charts, and emergency checklists as looking out the cockpit window.",
+      "Verify DGCA medical fitness (Class 2 then Class 1) BEFORE committing funds to flying school."
+    ],
+    "roadmap": {
+      "Class 9-10": "Build strong mental math, English communication, and physics fundamentals.",
+      "Class 11-12": "Take Physics & Math (PCM preferred); maintain good vision/health.",
+      "Undergraduate": "Clear DGCA Class 2/1 Medicals, ground papers, and choose a vetted DGCA-approved FTO or airline cadet pathway."
+    },
+    "interest_tags": ["hands_on", "tech_systems", "analytical"],
+    "environment": ["Cockpit", "Flight Operations"],
+    "futureme_scenes": [
+      { "id": "cockpit", "label": "Commercial Airliner Flight Deck", "prompt_hint": "crisp aviation captain uniform with gold epaulettes seated near a sunlit modern glass flight deck looking confident and approachable" },
+      { "id": "apron", "label": "Airport Flight Operations", "prompt_hint": "wearing crisp airline pilot uniform with flight bag beside a sleek commercial aircraft on a bright morning tarmac" }
+    ],
+    "sources": ["DGCA Civil Aviation Requirements (CAR) Section 7", "National Career Service"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "doctor-physician",
+    "title": "Medical Doctor / Physician",
+    "category": "Healthcare & Life Sciences",
+    "short_description": "Diagnose illnesses, care for patients, and advance clinical medicine.",
+    "overview": "Physicians combine deep biological knowledge with human empathy to diagnose conditions, prescribe treatment, and guide preventive healthcare.",
+    "day_to_day": [
+      "Consult with patients, take medical histories, and interpret diagnostic reports",
+      "Coordinate treatment plans with nurses, pharmacists, and specialists",
+      "Stay updated on clinical guidelines and medical research"
+    ],
+    "required_qualifications": "Class 12 with Physics, Chemistry, and Biology/Biotechnology (PCB/PCMB), qualifying NEET-UG, and completing MBBS (5.5 years including internship).",
+    "relevant_subjects": ["Biology", "Chemistry", "Physics", "English"],
+    "stream_compatibility": {
+      "primary": ["Science (PCB)", "Science (PCMB)"],
+      "alternative": []
+    },
+    "undergraduate_degrees": [
+      "MBBS (Bachelor of Medicine and Bachelor of Surgery — 4.5 years + 1-year compulsory rotating internship)"
+    ],
+    "entrance_exams": ["NEET-UG (conducted by NTA for all MBBS seats in India)"],
+    "institution_eligibility": "NMC requires Class 12 with Physics, Chemistry, Biology/Biotechnology, and English with minimum 50% in PCB (40% for reserved categories).",
+    "required_skills": ["Clinical Reasoning", "Empathy & Active Listening", "Long-term Stamina", "Evidence-based Decision Making"],
+    "specializations": ["Pediatrics", "Neurology", "Surgery", "Sports Medicine", "Community & Public Health"],
+    "career_opportunities": ["Hospitals & Clinics", "Medical Research", "Public Health Organizations", "Health-Tech Advisory"],
+    "indian_and_global_scope": "Permanent high societal need across urban hospitals, rural health centres, and global medical systems (with licensing exams).",
+    "indicative_salary_india": "₹7 LPA – ₹15 LPA post-MBBS/junior residency; grows substantially after MD/MS specialization (indicative).",
+    "challenges_and_limitations": "Long training timeline (5.5 years MBBS + 3 years MD/MS), intense NEET-UG competition, and emotionally demanding shifts.",
+    "alternative_entry_routes": "Allied healthcare careers (Physiotherapy, Public Health, Clinical Research, Medical Biotechnology) offer impactful medical work without the 9-year MBBS+MD path.",
+    "reality_check": [
+      "Medicine is a marathon of continuous learning, night shifts, and administrative documentation—not just dramatic TV emergencies.",
+      "Communication and patience with anxious families matter as much as memorizing anatomy."
+    ],
+    "roadmap": {
+      "Class 9-10": "Explore human biology, volunteer in school first-aid/health awareness clubs.",
+      "Class 11-12": "Choose PCB (or PCMB to keep engineering/biotech options open); master NCERT Biology and Chemistry.",
+      "Undergraduate": "Complete MBBS, explore clinical rotations, and decide on PG specialization or public health."
+    },
+    "interest_tags": ["scientific_curiosity", "people_communication", "analytical"],
+    "environment": ["Hospital & Clinic", "Medical Research Centre"],
+    "futureme_scenes": [
+      { "id": "clinic", "label": "Modern Hospital Consultation Room", "prompt_hint": "crisp white medical coat with stethoscope around neck in a warm, bright modern hospital clinic" },
+      { "id": "research_ward", "label": "Medical Diagnostic Lab", "prompt_hint": "wearing medical coat holding a digital patient tablet in a clean contemporary healthcare centre" }
+    ],
+    "sources": ["National Medical Commission (NMC) GMER", "NTA NEET-UG Information Bulletin"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "neuroscientist",
+    "title": "Neuroscientist",
+    "category": "Healthcare & Life Sciences",
+    "short_description": "Investigate how the brain, nervous system, memory, and cognition work.",
+    "overview": "Neuroscientists study neural circuits, brain imaging, neurodegenerative diseases, and brain-computer interfaces across biology, psychology, and computation.",
+    "day_to_day": [
+      "Design behavioral, cellular, or fMRI/EEG experiments",
+      "Analyze neural signal datasets using Python, R, or MATLAB",
+      "Publish findings and collaborate with clinicians or AI researchers"
+    ],
+    "required_qualifications": "Class 12 with Science (PCB, PCMB, or PCM depending on university), followed by B.Sc in Neuroscience, Life Sciences, Biotechnology, or Cognitive Science, and M.Sc/PhD.",
+    "relevant_subjects": ["Biology", "Chemistry", "Mathematics", "Psychology", "Physics"],
+    "stream_compatibility": {
+      "primary": ["Science (PCMB)", "Science (PCB)"],
+      "alternative": ["Science (PCM)", "Humanities / Arts"]
+    },
+    "undergraduate_degrees": [
+      "B.Sc (Hons) in Biological Sciences / Neuroscience / Biotechnology",
+      "BS-MS Dual Degree at IISERs or IISc Bengaluru",
+      "B.Tech Biomedical / Computational Biology (for computational neuroscience)"
+    ],
+    "entrance_exams": ["IAT (IISER Aptitude Test)", "CUET-UG", "NEST (NISER)", "NEET-UG (if entering via MBBS -> MD/PhD)"],
+    "institution_eligibility": "Varies by program: IISERs accept Science stream (PCM/PCB/PCMB); Cognitive Science M.Sc programs (IIT Gandhinagar, IIIT-H) welcome diverse undergrad backgrounds.",
+    "required_skills": ["Experimental Design", "Statistical Analysis", "Neurobiology", "Scientific Writing"],
+    "specializations": ["Cognitive Neuroscience", "Computational Neuroscience", "Neuropharmacology", "Brain-Computer Interfaces"],
+    "career_opportunities": ["National Brain Research Centre (NBRC)", "IISERs & IISc Labs", "Neuro-Tech & Med-Tech Startups", "Pharmaceutical R&D"],
+    "indian_and_global_scope": "Strong academic and translational neuro-tech ecosystem globally and growing hubs in India (NBRC, NCBS, NIMHANS, IITs).",
+    "indicative_salary_india": "Research fellowships during M.Sc/PhD; ₹8 LPA – ₹18+ LPA in neuro-tech, pharma R&D, or faculty roles (indicative).",
+    "challenges_and_limitations": "Pure neuroscience research almost always requires a Master's or PhD; experiments take patience.",
+    "alternative_entry_routes": "Enter computational neuroscience via B.Tech CS/Math or cognitive neuroscience via Psychology + Statistics.",
+    "reality_check": [
+      "Brain research combines wet-lab biology or EEG/MRI signal coding with heavy statistics—not quick sci-fi mind reading."
+    ],
+    "roadmap": {
+      "Class 9-10": "Explore biology and psychology books; ask how memory, sleep, and learning work.",
+      "Class 11-12": "PCMB keeps both biological and computational neuroscience doors wide open.",
+      "Undergraduate": "Aim for BS-MS (IISER/IISc) or B.Sc Life Sciences / B.Tech + summer lab internships."
+    },
+    "interest_tags": ["scientific_curiosity", "analytical", "tech_systems"],
+    "environment": ["Neuroscience Lab", "Brain Imaging Suite"],
+    "futureme_scenes": [
+      { "id": "brain_lab", "label": "Brain Imaging & Cognitive Lab", "prompt_hint": "modern neuroscience research lab with 3D brain scan visualizations on a screen behind, wearing a neat lab coat" },
+      { "id": "microscopy", "label": "Cellular Neuroscience Studio", "prompt_hint": "bright biomedical laboratory next to a high-precision fluorescence microscope and research notebook" }
+    ],
+    "sources": ["IISER Admissions IAT Guidelines", "National Brain Research Centre (NBRC)"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "biomedical-engineer",
+    "title": "Biomedical Engineer",
+    "category": "Healthcare & Life Sciences",
+    "short_description": "Create medical devices, prosthetics, diagnostic sensors, and healthcare technology.",
+    "overview": "Biomedical engineers bridge engineering and medicine—designing MRI scanners, wearable ECG monitors, smart prosthetics, and surgical instruments.",
+    "day_to_day": [
+      "Prototype wearable sensors or biocompatible medical hardware",
+      "Test device safety, signal accuracy, and regulatory compliance (CDSCO/ISO)",
+      "Work alongside doctors to solve real hospital workflow problems"
+    ],
+    "required_qualifications": "Class 12 PCM or PCMB (some private/biotech institutes also admit PCB) followed by B.Tech in Biomedical Engineering or ECE/Mechanical.",
+    "relevant_subjects": ["Physics", "Mathematics", "Biology", "Chemistry"],
+    "stream_compatibility": {
+      "primary": ["Science (PCMB)", "Science (PCM)"],
+      "alternative": ["Science (PCB)"]
+    },
+    "undergraduate_degrees": [
+      "B.Tech in Biomedical Engineering (IITs offer M.Tech/B.Tech-dual; NITs, Manipal, VIT offer B.Tech)",
+      "B.Tech in ECE / Mechanical + Biomedical minors"
+    ],
+    "entrance_exams": ["JEE Main", "Institute Entrance Tests (VITEEE, MET)", "State CETs"],
+    "institution_eligibility": "Most AICTE B.Tech Biomedical programs require PCM; select universities accept PCB with a bridge Mathematics course.",
+    "required_skills": ["Electronics & Sensors", "Human Anatomy Basics", "Signal Processing", "CAD Prototyping"],
+    "specializations": ["Medical Imaging", "Rehabilitation & Prosthetics", "Wearable Diagnostics", "Tissue Engineering"],
+    "career_opportunities": ["GE HealthCare, Siemens Healthineers, Philips", "Indian Med-Tech Startups", "Hospital Clinical Engineering"],
+    "indian_and_global_scope": "India's growing med-tech manufacturing sector (PLIs, med-tech parks) needs engineers who understand both biology and electronics.",
+    "indicative_salary_india": "₹5 LPA – ₹12 LPA starting range (indicative).",
+    "challenges_and_limitations": "Strict medical safety regulations mean long product validation cycles.",
+    "alternative_entry_routes": "Study ECE, Mechanical, or CS and move into healthcare devices via internships or M.Tech Biomedical.",
+    "reality_check": [
+      "If you love hospitals and healthcare impact but prefer building devices over clinical MBBS rotations, this is a strong fit."
+    ],
+    "roadmap": {
+      "Class 9-10": "Combine biology curiosity with electronics or science fair prototypes.",
+      "Class 11-12": "PCMB is ideal; PCM works for nearly all B.Tech programs.",
+      "Undergraduate": "Shadow clinicians to understand real medical device needs and build sensor prototypes."
+    },
+    "interest_tags": ["hands_on", "scientific_curiosity", "tech_systems"],
+    "environment": ["Med-Tech Lab", "Hospital R&D"],
+    "futureme_scenes": [
+      { "id": "medtech", "label": "Prosthetics & Med-Tech Lab", "prompt_hint": "clean bright med-tech engineering lab holding a sleek bionic prosthetic hand prototype and diagnostic tablet" },
+      { "id": "imaging", "label": "Medical Device R&D Suite", "prompt_hint": "modern biomedical lab with medical imaging displays and precision sensor instruments" }
+    ],
+    "sources": ["AICTE Approval Process Handbook", "IIT Biomedical Engineering Departments"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "genetic-counsellor",
+    "title": "Genetic Counsellor",
+    "category": "Healthcare & Life Sciences",
+    "short_description": "Help families understand inherited conditions, genomic tests, and medical choices.",
+    "overview": "Genetic counsellors translate complex DNA and genomic risk reports into clear, compassionate guidance for patients and doctors.",
+    "day_to_day": [
+      "Review family medical pedigrees and genomic sequencing results",
+      "Explain inherited health risks sensitively to patients and families",
+      "Coordinate with clinical geneticists, oncologists, and diagnostic labs"
+    ],
+    "required_qualifications": "Class 12 PCB/PCMB, Bachelor's in Genetics, Biotechnology, Life Sciences, or Nursing/MBBS, followed by M.Sc in Genetic Counselling (BGCI-certified).",
+    "relevant_subjects": ["Biology", "Chemistry", "Psychology", "English"],
+    "stream_compatibility": {
+      "primary": ["Science (PCB)", "Science (PCMB)"],
+      "alternative": []
+    },
+    "undergraduate_degrees": [
+      "B.Sc in Genetics / Biotechnology / Life Sciences / Biochemistry",
+      "Followed by M.Sc in Genetic Counselling (KMC Manipal, Vellore, Hyderabad, etc.)"
+    ],
+    "entrance_exams": ["CUET-UG", "University-specific M.Sc Genetic Counselling entrance tests"],
+    "institution_eligibility": "Class 12 with Biology is required for B.Sc Life Sciences/Genetics.",
+    "required_skills": ["Genetics & Genomics", "Empathetic Communication", "Ethical Judgement", "Pedigree Analysis"],
+    "specializations": ["Oncology Genomics", "Prenatal & Pediatric Genetics", "Cardiogenetics"],
+    "career_opportunities": ["Multi-specialty Hospitals", "Genomic Testing Companies (MedGenome, Strand)", "Academic Medical Centres"],
+    "indian_and_global_scope": "Rapidly emerging specialty as clinical genomic testing becomes affordable in India.",
+    "indicative_salary_india": "₹4.5 LPA – ₹10 LPA early career (indicative).",
+    "challenges_and_limitations": "Requires postgraduate specialization (M.Sc) and emotional resilience when discussing serious genetic findings.",
+    "alternative_entry_routes": "Enter from Psychology + Biology or Nursing into postgraduate Genetic Counselling programs.",
+    "reality_check": [
+      "Half of the job is molecular genetics; the other half is human counselling and clear communication."
+    ],
+    "roadmap": {
+      "Class 9-10": "Explore heredity, genetics basics, and communication activities.",
+      "Class 11-12": "Take PCB; build strong foundations in molecular biology.",
+      "Undergraduate": "Study B.Sc Genetics/Biotech, volunteer in health outreach, and apply for Board of Genetic Counseling India (BGCI) accredited M.Sc."
+    },
+    "interest_tags": ["people_communication", "scientific_curiosity", "analytical"],
+    "environment": ["Hospital Clinic", "Genomics Centre"],
+    "futureme_scenes": [
+      { "id": "genomics", "label": "Clinical Genomics Consultation", "prompt_hint": "calm sunlit hospital consultation office with subtle DNA sequencing chart on a sleek monitor, wearing smart clinical coat" }
+    ],
+    "sources": ["Board of Genetic Counseling India (BGCI)", "UGC Life Sciences Framework"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "actuary",
+    "title": "Actuarial Scientist",
+    "category": "Commerce & Finance",
+    "short_description": "Use probability, statistics, and financial theory to model risk for insurance, pensions, and climate.",
+    "overview": "Actuaries calculate the financial impact of uncertain future events—from health insurance pricing and pension funds to climate disaster risk.",
+    "day_to_day": [
+      "Build statistical mortality, catastrophe, or claims models in Python/R/Excel",
+      "Advise insurance and fintech executives on pricing and capital reserves",
+      "Prepare regulatory valuation reports"
+    ],
+    "required_qualifications": "Class 12 with Mathematics (Commerce + Math, Science PCM, or Humanities + Math), Bachelor's in Math/Stats/Actuarial Science/Economics/Commerce, plus Institute of Actuaries of India (IAI) exams.",
+    "relevant_subjects": ["Mathematics", "Statistics", "Economics", "Accountancy"],
+    "stream_compatibility": {
+      "primary": ["Commerce", "Science (PCM)"],
+      "alternative": ["Humanities / Arts"]
+    },
+    "undergraduate_degrees": [
+      "B.Sc in Actuarial Science / Statistics / Mathematics",
+      "B.Com (Hons) or B.A. (Hons) Economics alongside IAI professional papers"
+    ],
+    "entrance_exams": [
+      "ACET (Actuarial Common Entrance Test by IAI)",
+      "CUET-UG / university admission for Mathematics, Statistics, or Economics"
+    ],
+    "institution_eligibility": "Strong Class 12 Mathematics is essential for ACET and actuarial modeling.",
+    "required_skills": ["Probability & Statistics", "Financial Mathematics", "R / Python / SQL", "Structured Risk Thinking"],
+    "specializations": ["Life & Health Insurance", "Climate & Catastrophe Risk", "Pensions & Wealth", "InsurTech Data Science"],
+    "career_opportunities": ["Global Reinsurers (Swiss Re, Munich Re)", "Indian Insurers", "Consulting Firms (Deloitte, EY, Willis Towers Watson)"],
+    "indian_and_global_scope": "Globally portable credential with mutual recognition pathways across IAI (India) and IFoA (UK).",
+    "indicative_salary_india": "₹7 LPA – ₹15 LPA early analyst roles; grows significantly as IAI/IFoA papers are cleared (indicative).",
+    "challenges_and_limitations": "Clearing the full suite of IAI actuarial exams alongside work takes several years of disciplined study.",
+    "alternative_entry_routes": "Open to ANY stream (Commerce, Science, or Humanities) as long as you keep Mathematics strong.",
+    "reality_check": [
+      "Actuaries aren't traditional accountants—they are statistical risk modelers combining math, economics, and coding."
+    ],
+    "roadmap": {
+      "Class 9-10": "Enjoy probability puzzles, percentages, and data interpretation.",
+      "Class 11-12": "Take Core Mathematics regardless of whether you pick Commerce, Science, or Humanities.",
+      "Undergraduate": "Attempt ACET, learn Python/R, and clear initial Core Principles papers while earning a Stats/Econ/Commerce degree."
+    },
+    "interest_tags": ["analytical", "business_strategy"],
+    "environment": ["Analytics Office", "Financial Hub"],
+    "futureme_scenes": [
+      { "id": "risk_office", "label": "Risk & Actuarial Analytics Studio", "prompt_hint": "modern glass-walled financial analytics office with clean risk probability graphs on screen, wearing smart tailored formal blazer" }
+    ],
+    "sources": ["Institute of Actuaries of India (IAI)", "National Career Service"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "fintech-architect",
+    "title": "Fintech Product & Systems Lead",
+    "category": "Commerce & Finance",
+    "short_description": "Build digital payments, UPI tools, personal finance apps, and accessible banking systems.",
+    "overview": "Fintech professionals combine financial literacy, technology architecture, and user design to build fast, trustworthy financial products.",
+    "day_to_day": [
+      "Design payment flows, fraud-detection rules, or credit-scoring experiences",
+      "Coordinate between software engineers, RBI compliance teams, and UX designers",
+      "Analyze transaction conversion and user trust metrics"
+    ],
+    "required_qualifications": "Multiple routes: B.Com / BBA / Economics + tech/product skills, OR B.Tech CS + finance/product focus.",
+    "relevant_subjects": ["Economics", "Mathematics", "Computer Science", "Business Studies"],
+    "stream_compatibility": {
+      "primary": ["Commerce", "Science (PCM)"],
+      "alternative": ["Humanities / Arts"]
+    },
+    "undergraduate_degrees": [
+      "BBA in Fintech / Digital Business / B.Com (Hons) + Product/Analytics skills",
+      "B.Tech CS / B.Sc Data Science + Finance minor"
+    ],
+    "entrance_exams": ["CUET-UG", "IPMAT / NPAT / SET (for top BBA/BMS programs)", "JEE Main (for tech route)"],
+    "institution_eligibility": "Commerce with Applied/Core Math opens top BMS/BBA/Economics programs; CS/PCM opens engineering-first fintech roles.",
+    "required_skills": ["Financial Systems & UPI Basics", "Product Thinking", "SQL & Analytics", "Regulatory Awareness"],
+    "specializations": ["Digital Payments", "WealthTech & Investing", "Fraud & Risk Tech", "Financial Inclusion"],
+    "career_opportunities": ["Razorpay, Zerodha, PhonePe, CRED", "Global Banking Tech Centres", "Fintech Startups"],
+    "indian_and_global_scope": "India's DPI (UPI, ONDC, Account Aggregator) makes India a global leader in fintech innovation.",
+    "indicative_salary_india": "₹7 LPA – ₹18 LPA across analyst, product, and engineering tracks (indicative).",
+    "challenges_and_limitations": "Strict RBI compliance and zero tolerance for security or ledger mistakes.",
+    "alternative_entry_routes": "Both Commerce+Math students and Engineering students thrive here; MBA or product fellowships help bridge gaps.",
+    "reality_check": [
+      "You don't need to pick only CA or only coding—fintech needs people who understand both money flows and digital user experience."
+    ],
+    "roadmap": {
+      "Class 9-10": "Understand how digital payments, interest, and budgets work; try basic spreadsheet/app mockups.",
+      "Class 11-12": "Commerce with Mathematics or PCM + CS/Economics.",
+      "Undergraduate": "Build product case studies, learn SQL/Python, and intern at fintech startups."
+    },
+    "interest_tags": ["business_strategy", "tech_systems", "analytical"],
+    "environment": ["Tech & Finance Hub", "Startup Studio"],
+    "futureme_scenes": [
+      { "id": "fintech_hq", "label": "Modern Fintech Product Studio", "prompt_hint": "bright contemporary Bengaluru tech office with clean payment UI wireframes on a large display, wearing smart modern blazer" }
+    ],
+    "sources": ["UGC NEP Multidisciplinary Guidelines", "National Payments Corporation / Industry Frameworks"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "quantitative-analyst",
+    "title": "Quantitative Finance Analyst",
+    "category": "Commerce & Finance",
+    "short_description": "Use mathematics, algorithms, and data science to model financial markets.",
+    "overview": "Quants design mathematical models to price financial instruments, manage portfolio risk, and test systematic trading strategies.",
+    "day_to_day": [
+      "Clean historical market datasets and test statistical hypotheses",
+      "Write high-speed C++ or Python backtesting models",
+      "Monitor portfolio risk exposures with traders and risk officers"
+    ],
+    "required_qualifications": "Class 12 with Mathematics, followed by degrees in Mathematics, Statistics, Economics (Quant track), Financial Engineering, or Computer Science.",
+    "relevant_subjects": ["Mathematics", "Statistics", "Economics", "Computer Science"],
+    "stream_compatibility": {
+      "primary": ["Science (PCM)", "Commerce"],
+      "alternative": []
+    },
+    "undergraduate_degrees": [
+      "B.Tech in CS / Mathematics & Computing",
+      "B.Sc (Hons) Statistics / Mathematics / Quantitative Economics"
+    ],
+    "entrance_exams": ["JEE Main / Advanced", "ISI / CMI Entrance", "CUET-UG"],
+    "institution_eligibility": "High proficiency in Class 12 Mathematics is mandatory.",
+    "required_skills": ["Stochastic Calculus & Probability", "Python / C++", "Econometrics", "Critical Skepticism"],
+    "specializations": ["Risk Modelling", "Derivatives Pricing", "Algorithmic Execution", "ESG Quant Research"],
+    "career_opportunities": ["Investment Banks", "Asset Management Firms", "Global Quant Research Centres in Mumbai/Bengaluru"],
+    "indian_and_global_scope": "Concentrated in Mumbai, Bengaluru, Gurugram, and global financial hubs.",
+    "indicative_salary_india": "₹12 LPA – ₹30+ LPA at top institutions (indicative, highly selective).",
+    "challenges_and_limitations": "Very intense competition and mathematical rigour; high-pressure market deadlines.",
+    "alternative_entry_routes": "Strong Commerce+Math students can take Economics/Statistics + CFA/MFE.",
+    "reality_check": [
+      "Quant finance is 90% careful statistical testing and risk control—not Hollywood fast-talking trading floors."
+    ],
+    "roadmap": {
+      "Class 9-10": "Build strong speed and intuition in algebra, graphs, and probability.",
+      "Class 11-12": "Focus on Mathematics and programming.",
+      "Undergraduate": "Study Mathematics, Statistics, or CS; build quantitative data projects."
+    },
+    "interest_tags": ["analytical", "business_strategy", "tech_systems"],
+    "environment": ["Quantitative Desk", "Financial Research Lab"],
+    "futureme_scenes": [
+      { "id": "quant_desk", "label": "Financial Research & Quant Desk", "prompt_hint": "modern financial research studio with clean quantitative charts on curved monitors, wearing crisp formal shirt" }
+    ],
+    "sources": ["ISI / CMI Curricula", "CFA Institute / National Career Service"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "entrepreneur-founder",
+    "title": "Entrepreneur & Venture Builder",
+    "category": "Commerce & Finance",
+    "short_description": "Identify real-world problems and build sustainable products, services, or social enterprises.",
+    "overview": "Entrepreneurs combine customer discovery, product creation, team leadership, and financial discipline to turn ideas into organizations.",
+    "day_to_day": [
+      "Talk to customers to understand unsolved pain points",
+      "Iterate on product prototypes, pricing, and unit economics",
+      "Pitch partners, manage budgets, and lead a small team"
+    ],
+    "required_qualifications": "No single degree is required—Commerce, Science, or Humanities graduates launch ventures. BBA/B.Com/B.Tech/Design degrees provide strong foundations.",
+    "relevant_subjects": ["Economics", "Business Studies", "Mathematics", "Computer Science", "Psychology"],
+    "stream_compatibility": {
+      "primary": ["Commerce", "Science (PCM)", "Humanities / Arts"],
+      "alternative": ["Science (PCB)", "Science (PCMB)", "Vocational / Mixed"]
+    },
+    "undergraduate_degrees": [
+      "Any domain degree matching the industry you want to build in (B.Tech, BBA, B.Des, B.Com, BA Economics)",
+      "University entrepreneurship cells and incubation programs (IITs, IIMs, Ashoka, DU)"
+    ],
+    "entrance_exams": ["Depends on chosen undergraduate degree (CUET-UG, IPMAT, JEE, UCEED)"],
+    "institution_eligibility": "Open across all Class 11–12 streams.",
+    "required_skills": ["Customer Empathy", "Financial Literacy", "Resilience & Execution", "Storytelling & Sales"],
+    "specializations": ["Tech Startups", "Social Entrepreneurship", "D2C & Consumer Brands", "Deep-Tech Commercialization"],
+    "career_opportunities": ["Founder / Co-Founder", "Venture Studio Builder", "Product & Growth Leadership"],
+    "indian_and_global_scope": "India has one of the world's largest startup ecosystems with strong university incubators and Startup India support.",
+    "indicative_salary_india": "Unpredictable early on—founders often earn minimal income initially before revenue or funding grows.",
+    "challenges_and_limitations": "High financial uncertainty, rejection, and heavy personal responsibility.",
+    "alternative_entry_routes": "Work 2–3 years inside an early-stage startup or family business first to learn operations before launching your own.",
+    "reality_check": [
+      "Entrepreneurship is mostly unglamorous daily execution—customer calls, bookkeeping, fixing broken shipments—not just stage pitches."
+    ],
+    "roadmap": {
+      "Class 9-10": "Run small school projects, stalls, or digital clubs to learn how people decide to buy or join.",
+      "Class 11-12": "Pick a stream matching the problems you love solving; learn basic accounting and communication.",
+      "Undergraduate": "Join campus E-Cells, build tiny real-world experiments with real users."
+    },
+    "interest_tags": ["business_strategy", "people_communication", "creative"],
+    "environment": ["Startup Co-Working Studio", "Field & Customer Sites"],
+    "futureme_scenes": [
+      { "id": "startup_studio", "label": "Modern Startup Studio", "prompt_hint": "warm sunlit startup studio standing near a glass whiteboard covered in product sketches, wearing smart-casual blazer" }
+    ],
+    "sources": ["Startup India", "AICTE Innovation & Entrepreneurship Cell Guidelines"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "ux-researcher",
+    "title": "UX Researcher",
+    "category": "Humanities & Social Sciences",
+    "short_description": "Study human behavior to shape intuitive, accessible apps, hardware, and public services.",
+    "overview": "UX (User Experience) researchers bridge psychology, design, and technology—observing how real people interact with products so teams build what actually works.",
+    "day_to_day": [
+      "Conduct user interviews, usability tests, and field observations",
+      "Synthesize behavioral patterns into actionable product insights",
+      "Test accessibility for diverse ages, languages, and abilities"
+    ],
+    "required_qualifications": "Open across Humanities, Commerce, and Science! Degrees in Design (B.Des), Psychology, Sociology, HCI, or Computer Science.",
+    "relevant_subjects": ["Psychology", "Sociology", "English", "Computer Science", "Visual Arts"],
+    "stream_compatibility": {
+      "primary": ["Humanities / Arts", "Commerce"],
+      "alternative": ["Science (PCM)", "Science (PCB)", "Science (PCMB)"]
+    },
+    "undergraduate_degrees": [
+      "B.Des (IIT Bombay IDC, IIT Delhi, NID, IIITDM) with Interaction/UX focus",
+      "B.A. / B.Sc in Psychology or Sociology + UX Research certifications"
+    ],
+    "entrance_exams": ["UCEED (for IIT B.Des)", "NID DAT", "CUET-UG (for Psychology/Sociology)"],
+    "institution_eligibility": "UCEED and NID DAT welcome students from ALL Class 12 streams (Arts, Commerce, and Science).",
+    "required_skills": ["Qualitative Interviewing", "Usability Testing", "Survey Statistics", "Empathy & Synthesis"],
+    "specializations": ["Accessibility Research", "Vernacular / Next-Billion-Users UX", "Mixed-Methods Product Research"],
+    "career_opportunities": ["Product Tech Companies", "Design Consultancies", "Digital Public Infrastructure Teams"],
+    "indian_and_global_scope": "Essential role across consumer apps, ed-tech, health-tech, and global design studios.",
+    "indicative_salary_india": "₹6 LPA – ₹15 LPA early career (indicative).",
+    "challenges_and_limitations": "Requires defending user evidence diplomatically when teams want quick shortcuts.",
+    "alternative_entry_routes": "Study Psychology, English, or Engineering, build 2–3 real usability case studies, and enter UX research.",
+    "reality_check": [
+      "UX Research is less about picking button colors and more about asking unbiased questions and watching where users actually get stuck."
+    ],
+    "roadmap": {
+      "Class 9-10": "Observe why certain apps or school tools confuse people; practice interviewing classmates neutrally.",
+      "Class 11-12": "Humanities (Psychology/Sociology), Commerce, or Science all work; consider preparing for UCEED/NID.",
+      "Undergraduate": "Run real usability studies and build a crisp research portfolio."
+    },
+    "interest_tags": ["people_communication", "creative", "analytical"],
+    "environment": ["Design Studio", "Field Observation"],
+    "futureme_scenes": [
+      { "id": "ux_studio", "label": "Human-Centered Design Studio", "prompt_hint": "bright creative design studio with user journey sticky-note boards and tablet prototypes, wearing smart modern creative attire" }
+    ],
+    "sources": ["IIT Bombay UCEED Information Brochure", "NID Admissions Guidelines"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "behavioural-economist",
+    "title": "Behavioural Economist",
+    "category": "Humanities & Social Sciences",
+    "short_description": "Combine psychology and economics to understand how people make real-world decisions.",
+    "overview": "Behavioural economists study why humans don't always act like textbook spreadsheets—helping design better savings habits, public health nudges, and fair policies.",
+    "day_to_day": [
+      "Design randomized field experiments and behavioral surveys",
+      "Analyze choice patterns using econometrics and statistical tools",
+      "Advise policy units, banks, or product teams on ethical choice architecture"
+    ],
+    "required_qualifications": "Class 12 in any stream (Mathematics strongly recommended for top Economics programs), followed by B.A./B.Sc in Economics or Psychology and Master's.",
+    "relevant_subjects": ["Economics", "Psychology", "Mathematics", "Statistics", "Political Science"],
+    "stream_compatibility": {
+      "primary": ["Humanities / Arts", "Commerce"],
+      "alternative": ["Science (PCM)", "Science (PCMB)"]
+    },
+    "undergraduate_degrees": [
+      "B.A. (Hons) / B.Sc in Economics (DU, Ashoka, Gokhale Institute, Madras School of Economics)",
+      "B.A. Psychology + Economics minor"
+    ],
+    "entrance_exams": ["CUET-UG", "University tests (Ashoka, Christ, St. Xavier's)"],
+    "institution_eligibility": "Many top Economics (Hons) programs require Mathematics/Applied Mathematics in Class 12.",
+    "required_skills": ["Experimental Design", "Econometrics & R/Stata", "Cognitive Bias Frameworks", "Policy Writing"],
+    "specializations": ["Public Health & Sanitation Nudges", "Consumer Finance Behaviour", "Climate Adoption Behaviour"],
+    "career_opportunities": ["NITI Aayog / Policy Think Tanks", "Development Organizations (J-PAL, Busara)", "Consumer Insights & Fintech"],
+    "indian_and_global_scope": "Strong presence in development economics, consumer tech, and public policy institutes.",
+    "indicative_salary_india": "₹6 LPA – ₹14 LPA early career in research/consulting (indicative).",
+    "challenges_and_limitations": "Often requires a Master's degree for lead research positions; requires comfort with statistics.",
+    "alternative_entry_routes": "Start with Economics, Psychology, or Statistics and specialize via a Master's in Behavioural Science.",
+    "reality_check": [
+      "It is deeply empirical—you spend substantial time cleaning survey data and running A/B statistical tests."
+    ],
+    "roadmap": {
+      "Class 9-10": "Read accessible books on decision-making and notice how everyday incentives work.",
+      "Class 11-12": "Pair Economics or Psychology with Mathematics/Applied Math.",
+      "Undergraduate": "Learn R/Python statistics and assist faculty with behavioral surveys."
+    },
+    "interest_tags": ["analytical", "people_communication", "scientific_curiosity"],
+    "environment": ["Research Institute", "Policy Lab"],
+    "futureme_scenes": [
+      { "id": "policy_lab", "label": "Behavioural Insights Think Tank", "prompt_hint": "warm modern academic research office with bookshelves and clean behavioral experiment charts on a tablet" }
+    ],
+    "sources": ["UGC Economics Curriculum", "CUET-UG University Eligibility Matrix"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "public-policy-analyst",
+    "title": "Public Policy & Tech Governance Analyst",
+    "category": "Humanities & Social Sciences",
+    "short_description": "Shape laws and public programs on AI ethics, climate transition, education, and civic systems.",
+    "overview": "Public policy analysts research social, economic, and technological challenges to design evidence-backed policies for governments, NGOs, and international bodies.",
+    "day_to_day": [
+      "Analyze legislative bills, economic impact data, and stakeholder feedback",
+      "Write concise policy briefs for ministries, think tanks, or industry coalitions",
+      "Facilitate roundtables with citizens, technologists, and regulators"
+    ],
+    "required_qualifications": "Any Class 12 stream, followed by Bachelor's in Political Science, Economics, Law, Public Policy, or STEM + Master's in Public Policy (MPP).",
+    "relevant_subjects": ["Political Science", "Economics", "History", "Sociology", "English"],
+    "stream_compatibility": {
+      "primary": ["Humanities / Arts", "Commerce"],
+      "alternative": ["Science (PCM)", "Science (PCB)", "Science (PCMB)"]
+    },
+    "undergraduate_degrees": [
+      "B.A. (Hons) Political Science / Economics / Public Policy",
+      "5-year Integrated Law (B.A. LL.B)"
+    ],
+    "entrance_exams": ["CUET-UG", "CLAT / AILET (if pursuing Law route)"],
+    "institution_eligibility": "Open to students from all streams.",
+    "required_skills": ["Policy Research", "Clear Persuasive Writing", "Data Literacy", "Stakeholder Diplomacy"],
+    "specializations": ["AI & Digital Governance", "Climate & Urban Policy", "Education & Health Systems"],
+    "career_opportunities": ["Policy Think Tanks (PRS, Vidhi, Takshashila)", "Government Fellowships (LAMP)", "UN / World Bank / NGOs"],
+    "indian_and_global_scope": "Growing demand for policy analysts who can bridge technology/AI and governance.",
+    "indicative_salary_india": "₹5 LPA – ₹12 LPA early career at think tanks and consultancies (indicative).",
+    "challenges_and_limitations": "Policy impact happens slowly; requires patience and nuanced negotiation across competing viewpoints.",
+    "alternative_entry_routes": "STEM graduates also enter tech policy strongly via fellowships (like LAMP or Young India Fellowship).",
+    "reality_check": [
+      "Policy work is mostly deep reading, structured writing, and stakeholder meetings—not loud political speeches."
+    ],
+    "roadmap": {
+      "Class 9-10": "Follow civic issues, join debate or Model UN, and practice summarizing news objectively.",
+      "Class 11-12": "Humanities, Commerce, or Science all work—focus on reading comprehension and analytical writing.",
+      "Undergraduate": "Intern with think tanks, MPs (LAMP), or civic data groups."
+    },
+    "interest_tags": ["people_communication", "analytical", "business_strategy"],
+    "environment": ["Think Tank", "Civic Institutions"],
+    "futureme_scenes": [
+      { "id": "think_tank", "label": "Policy Research Institute", "prompt_hint": "bright contemporary civic policy library with policy dossiers and laptop, wearing smart formal attire" }
+    ],
+    "sources": ["UGC Humanities Framework", "National Career Service"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "corporate-litigation-lawyer",
+    "title": "Advocate & Legal Counsel",
+    "category": "Humanities & Social Sciences",
+    "short_description": "Advise clients, argue cases, draft contracts, and protect constitutional or IP rights.",
+    "overview": "Modern law spans courtroom litigation, constitutional advocacy, intellectual property, climate law, and corporate advisory.",
+    "day_to_day": [
+      "Research statutes, judicial precedents, and case filings",
+      "Draft legal briefs, agreements, or technology/IP compliance memos",
+      "Represent clients in courts, tribunals, or mediation rooms"
+    ],
+    "required_qualifications": "Any Class 12 stream, followed by 5-year Integrated LL.B (B.A. LL.B / BBA LL.B / B.Sc LL.B) OR any graduation + 3-year LL.B, plus All India Bar Examination (AIBE).",
+    "relevant_subjects": ["English", "Political Science", "History", "Economics", "Legal Studies"],
+    "stream_compatibility": {
+      "primary": ["Humanities / Arts", "Commerce"],
+      "alternative": ["Science (PCM)", "Science (PCB)", "Science (PCMB)"]
+    },
+    "undergraduate_degrees": [
+      "5-year Integrated B.A. LL.B / BBA LL.B (National Law Universities & recognized law schools)",
+      "3-year LL.B after any Bachelor's degree (DU Faculty of Law, GLC Mumbai, etc.)"
+    ],
+    "entrance_exams": ["CLAT (for NLUs)", "AILET (NLU Delhi)", "SLAT / MHCET Law"],
+    "institution_eligibility": "Bar Council of India (BCI) norms require minimum 45% in Class 12 (40% SC/ST) across ANY stream for 5-year LL.B.",
+    "required_skills": ["Logical & Legal Reasoning", "Precision Writing", "Oral Advocacy", "Reading Comprehension"],
+    "specializations": ["Technology & IP Law", "Constitutional Litigation", "Corporate & M&A Law", "Environmental Law"],
+    "career_opportunities": ["High Court & Supreme Court Practice", "Law Firms", "In-House Tech/Media Legal Teams", "Judicial Services"],
+    "indian_and_global_scope": "Massive diversity across litigation, corporate law, and specialized IP/cyber law.",
+    "indicative_salary_india": "Wide range: modest early years in independent litigation; ₹10 LPA – ₹18+ LPA at tier-1 corporate law firms (indicative).",
+    "challenges_and_limitations": "Independent litigation requires 3–5 years of patience and mentorship; corporate law involves long hours.",
+    "alternative_entry_routes": "Even Science/Engineering students can enter patent/IP law via a 3-year LL.B after graduation.",
+    "reality_check": [
+      "Law is 85% reading statutes, analyzing fine print, and drafting precise arguments—not just dramatic courtroom speeches."
+    ],
+    "roadmap": {
+      "Class 9-10": "Build strong reading speed, structured argumentation, and English clarity.",
+      "Class 11-12": "Any stream works; prepare for CLAT's reading-based reasoning sections.",
+      "Undergraduate": "Participate in moot courts, legal aid clinics, and court/firm internships."
+    },
+    "interest_tags": ["people_communication", "analytical", "business_strategy"],
+    "environment": ["Chambers & Courtroom", "Legal Advisory Office"],
+    "futureme_scenes": [
+      { "id": "law_library", "label": "Legal Chambers & Law Library", "prompt_hint": "classic sunlit legal chambers with tall law-book shelves, wearing crisp dark advocate blazer and holding a leather case file" }
+    ],
+    "sources": ["Bar Council of India (BCI) Rules of Legal Education", "Consortium of NLUs (CLAT)"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "architect",
+    "title": "Architect & Sustainable Urban Designer",
+    "category": "Creative Industries",
+    "short_description": "Design resilient buildings, public spaces, and climate-smart cities.",
+    "overview": "Architects blend spatial art, structural engineering, climate responsiveness, and human culture to shape how people live and gather.",
+    "day_to_day": [
+      "Sketch concepts, build 3D BIM/CAD architectural models, and test daylighting",
+      "Coordinate with structural engineers, landscape planners, and clients",
+      "Visit construction sites to verify materials and craftsmanship"
+    ],
+    "required_qualifications": "Class 12 with Physics, Chemistry, and Mathematics (PCM — or Diploma with Math), qualifying NATA or JEE Main Paper 2, and completing 5-year B.Arch (COA-approved).",
+    "relevant_subjects": ["Mathematics", "Physics", "Visual Arts", "Geography"],
+    "stream_compatibility": {
+      "primary": ["Science (PCM)", "Science (PCMB)"],
+      "alternative": []
+    },
+    "undergraduate_degrees": ["B.Arch (5-year Council of Architecture approved degree at NITs, SPA Delhi/Bhopal/Vijayawada, JJ College, CEPT)"],
+    "entrance_exams": ["NATA (Council of Architecture)", "JEE Main Paper 2 (B.Arch)"],
+    "institution_eligibility": "Council of Architecture (COA) mandates Class 12 with Physics, Chemistry, and Mathematics (minimum 50% aggregate in PCM and overall).",
+    "required_skills": ["Spatial Visualization", "Hand Sketching & CAD/BIM", "Climate-Responsive Design", "Project Coordination"],
+    "specializations": ["Sustainable Green Architecture", "Urban Design", "Heritage Conservation", "Interior Architecture"],
+    "career_opportunities": ["Architecture Practices", "Urban Planning Consultancies", "Sustainable Real Estate", "Independent Studio"],
+    "indian_and_global_scope": "Strong urban growth in India creates demand for climate-resilient, low-carbon buildings.",
+    "indicative_salary_india": "₹4.5 LPA – ₹9 LPA starting; grows substantially with studio leadership or independent practice (indicative).",
+    "challenges_and_limitations": "5-year studio-heavy degree with tight critique deadlines and modest starting pay before licensure/experience.",
+    "alternative_entry_routes": "Non-PCM students interested in spatial design can explore Interior Design or Industrial Design via UCEED/NID.",
+    "reality_check": [
+      "Architecture isn't pure drawing—you spend substantial time on building codes, plumbing/HVAC coordination, structural limits, and site supervision."
+    ],
+    "roadmap": {
+      "Class 9-10": "Practice freehand perspective sketching and notice how local buildings handle heat and light.",
+      "Class 11-12": "Keep PCM (mandatory for B.Arch in India!) and build a sketching habit for NATA.",
+      "Undergraduate": "Complete 5-year B.Arch, intern at thoughtful studios, and register with COA."
+    },
+    "interest_tags": ["creative", "hands_on", "analytical"],
+    "environment": ["Design Studio", "Construction Site"],
+    "futureme_scenes": [
+      { "id": "arch_studio", "label": "Architectural Design Studio", "prompt_hint": "bright architectural studio beside a detailed timber architectural scale model and rolled blueprints, wearing smart minimalist attire" }
+    ],
+    "sources": ["Council of Architecture (COA) Minimum Standards", "NATA Official Brochure"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "game-designer",
+    "title": "Game Designer & Interactive Developer",
+    "category": "Creative Industries",
+    "short_description": "Craft interactive worlds, gameplay mechanics, narrative systems, and real-time 3D experiences.",
+    "overview": "Game designers and developers combine storytelling, psychology, art direction, and real-time programming (Unity/Unreal) to build games and educational simulations.",
+    "day_to_day": [
+      "Design core gameplay loops, level progression, and player feedback",
+      "Prototype mechanics in Unity (C#) or Unreal Engine (C++/Blueprints)",
+      "Run playtests to spot frustration points and balance difficulty"
+    ],
+    "required_qualifications": "Multiple pathways: B.Des in Game Design (NID/UCEED/private design schools) OR B.Tech CS/IT + portfolio of playable prototypes.",
+    "relevant_subjects": ["Computer Science", "Mathematics", "Visual Arts", "English", "Physics"],
+    "stream_compatibility": {
+      "primary": ["Science (PCM)", "Humanities / Arts"],
+      "alternative": ["Commerce", "Vocational / Mixed"]
+    },
+    "undergraduate_degrees": [
+      "B.Tech in Computer Science (Game Programming track)",
+      "B.Des in Game Design / Animation & Interactive Media"
+    ],
+    "entrance_exams": ["UCEED", "NID DAT", "JEE Main (for CS route)"],
+    "institution_eligibility": "Design route (UCEED/NID) is open to all streams; CS Engineering route requires PCM.",
+    "required_skills": ["Game Mechanics & Systems", "C# / C++ / Godot", "3D Math & Physics", "Playtest Iteration"],
+    "specializations": ["Gameplay Systems Design", "Technical Art & Shaders", "Narrative Design", "Serious/Educational Simulations"],
+    "career_opportunities": ["Indian & Global Game Studios", "Ed-Tech Interactive Simulations", "AR/VR & Spatial Computing"],
+    "indian_and_global_scope": "India's game development and interactive simulation studio ecosystem is growing rapidly.",
+    "indicative_salary_india": "₹5 LPA – ₹14 LPA depending on programming vs. art/design role and studio tier (indicative).",
+    "challenges_and_limitations": "Highly portfolio-driven—degrees alone rarely land jobs without shipped playable prototypes.",
+    "alternative_entry_routes": "Participate in 48-hour game jams in high school/college using Godot or Unity to build a real portfolio.",
+    "reality_check": [
+      "Making games is very different from playing games—expect lots of bug fixing, math tuning, and cutting favorite features that don't playtest well."
+    ],
+    "roadmap": {
+      "Class 9-10": "Build tiny 2D games in Scratch, Godot, or Unity; learn why games feel responsive.",
+      "Class 11-12": "Choose PCM+CS (for programming) or Humanities/Any Stream + Design prep (for UCEED/NID).",
+      "Undergraduate": "Ship 4–6 small playable games, join game jams, and specialize."
+    },
+    "interest_tags": ["creative", "tech_systems", "hands_on"],
+    "environment": ["Interactive Media Studio", "Tech Lab"],
+    "futureme_scenes": [
+      { "id": "game_studio", "label": "Game Development Studio", "prompt_hint": "modern creative game studio with 3D level editor wireframes on a wide display and concept sketches on the desk" }
+    ],
+    "sources": ["NID / UCEED Design Curricula", "AICTE Computer Science Guidelines"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "filmmaker",
+    "title": "Film Director & Visual Storyteller",
+    "category": "Creative Industries",
+    "short_description": "Direct visual narratives across cinema, documentaries, and digital media.",
+    "overview": "Filmmakers coordinate scriptwriting, cinematography, sound, editing, and actor performance to tell compelling stories that move audiences.",
+    "day_to_day": [
+      "Break down scripts into shot lists, storyboards, and lighting plans",
+      "Direct cast and crew on location or studio sets",
+      "Shape pacing, color, and soundscapes in post-production editing suites"
+    ],
+    "required_qualifications": "Any Class 12 stream, followed by Bachelor's in Film, Mass Communication, Media Arts, or any graduation + PG Diploma at FTII Pune / SRFTI Kolkata.",
+    "relevant_subjects": ["English", "Visual Arts", "History", "Psychology", "Media Studies"],
+    "stream_compatibility": {
+      "primary": ["Humanities / Arts", "Commerce"],
+      "alternative": ["Science (PCM)", "Science (PCB)", "Vocational / Mixed"]
+    },
+    "undergraduate_degrees": [
+      "B.A. in Film, Television & New Media / Mass Communication",
+      "B.Des in Film & Video Communication (NID)",
+      "Any Bachelor's degree + PG Diploma at FTII Pune / SRFTI Kolkata"
+    ],
+    "entrance_exams": ["JET (FTII / SRFTI Joint Entrance Test)", "NID DAT", "CUET-UG"],
+    "institution_eligibility": "Open to students from ALL academic streams.",
+    "required_skills": ["Visual Storytelling", "Cinematography & Editing", "Team Leadership", "Production Budgeting"],
+    "specializations": ["Narrative Direction", "Documentary Filmmaking", "Cinematography", "Sound & Editing"],
+    "career_opportunities": ["Film & OTT Production Houses", "Documentary & Impact Media", "Commercial & Brand Storytelling"],
+    "indian_and_global_scope": "India produces one of the largest volumes of regional, documentary, and OTT content worldwide.",
+    "indicative_salary_india": "Project-based early on; grows with portfolio, credits, and production roles (indicative).",
+    "challenges_and_limitations": "Irregular project schedules, intense competition, and early financial unpredictability.",
+    "alternative_entry_routes": "Start shooting 2-minute micro-films on a smartphone, learn editing, and assist independent directors.",
+    "reality_check": [
+      "Directing is 70% logistics, scheduling, team management, and problem-solving on tight budgets—not just creative inspiration."
+    ],
+    "roadmap": {
+      "Class 9-10": "Shoot short 1-minute visual stories with friends; study framing and sound.",
+      "Class 11-12": "Any stream works; build a small YouTube/festival portfolio of short documentaries.",
+      "Undergraduate": "Study film/media or a domain you want to make films about, and target FTII/SRFTI or studio internships."
+    },
+    "interest_tags": ["creative", "people_communication", "hands_on"],
+    "environment": ["Film Set", "Editing Suite"],
+    "futureme_scenes": [
+      { "id": "film_set", "label": "Cinema Production Set", "prompt_hint": "on a modern film studio set beside a cinema camera on a tripod and warm key lights, holding a director's storyboard tablet" }
+    ],
+    "sources": ["FTII Pune Admissions Prospectus", "NID Film & Video Communication"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "industrial-designer",
+    "title": "Industrial & Product Designer",
+    "category": "Creative Industries",
+    "short_description": "Design everyday physical products—from EVs and medical tools to sustainable packaging.",
+    "overview": "Industrial designers combine ergonomics, aesthetics, materials engineering, and user empathy to make physical products intuitive and durable.",
+    "day_to_day": [
+      "Sketch product forms and build foam/3D-printed physical prototypes",
+      "Test ergonomics and material durability with real users",
+      "Work with manufacturing engineers on tooling and cost"
+    ],
+    "required_qualifications": "Any Class 12 stream (some IIT B.Des seats accept all streams; verify annual UCEED seat matrix for PCM-only vs. open seats), followed by B.Des in Industrial/Product Design.",
+    "relevant_subjects": ["Visual Arts", "Physics", "Mathematics", "Computer Science"],
+    "stream_compatibility": {
+      "primary": ["Humanities / Arts", "Science (PCM)"],
+      "alternative": ["Commerce", "Science (PCB)", "Vocational / Mixed"]
+    },
+    "undergraduate_degrees": [
+      "B.Des in Industrial / Product Design (NID Ahmedabad, IIT Bombay IDC, IIT Delhi, IIT Guwahati)"
+    ],
+    "entrance_exams": ["UCEED", "NID DAT"],
+    "institution_eligibility": "NID DAT accepts all Class 12 streams; UCEED accepts all streams at several IITs (with select institutes preferring Science/Math—verify yearly UCEED brochure).",
+    "required_skills": ["3D Form & Sketching", "CAD & Prototyping", "Ergonomics", "Materials & Manufacturing"],
+    "specializations": ["Consumer Hardware", "Mobility & EV Design", "Medical Product Design", "Sustainable Packaging"],
+    "career_opportunities": ["Consumer Electronics & EV Companies", "Design Studios", "Hardware Startups"],
+    "indian_and_global_scope": "Increasing demand as Indian hardware, EV, and consumer brands invest in original product design.",
+    "indicative_salary_india": "₹6 LPA – ₹14 LPA starting range (indicative).",
+    "challenges_and_limitations": "Requires balancing creative vision with manufacturing constraints and tooling budgets.",
+    "alternative_entry_routes": "Mechanical Engineering graduates also enter Industrial Design via CEED (M.Des).",
+    "reality_check": [
+      "Every curve on a product has to be manufacturable, affordable, repairable, and safe."
+    ],
+    "roadmap": {
+      "Class 9-10": "Take apart broken gadgets safely to see how parts snap together; sketch objects from life.",
+      "Class 11-12": "Prepare a design portfolio and practice UCEED/NID sketching & observation.",
+      "Undergraduate": "Complete B.Des, master CAD + workshop prototyping, and intern at hardware studios."
+    },
+    "interest_tags": ["creative", "hands_on", "tech_systems"],
+    "environment": ["Prototyping Workshop", "Design Studio"],
+    "futureme_scenes": [
+      { "id": "product_workshop", "label": "Industrial Prototyping Studio", "prompt_hint": "sunlit industrial design workshop with sleek 3D-printed hardware prototypes and product sketches on a wooden drafting table" }
+    ],
+    "sources": ["UCEED Official Information Brochure", "NID Admissions"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "computational-linguist",
+    "title": "Computational Linguist",
+    "category": "Interdisciplinary Careers",
+    "short_description": "Bridge human languages and AI—building translation, speech, and multilingual systems.",
+    "overview": "Computational linguists combine grammar, phonetics, and NLP algorithms so software understands India's 22+ official languages and global speech.",
+    "day_to_day": [
+      "Analyze syntactic, semantic, and cultural nuances in multilingual text/speech",
+      "Design annotation schemas and evaluate language model accuracy",
+      "Collaborate with ML engineers on voice assistants and translation tools"
+    ],
+    "required_qualifications": "Two classic routes: B.A./M.A. in Linguistics + coding/NLP skills, OR B.Tech CS/CL (e.g., IIIT Hyderabad CLD dual degree).",
+    "relevant_subjects": ["English", "Languages", "Computer Science", "Mathematics"],
+    "stream_compatibility": {
+      "primary": ["Humanities / Arts", "Science (PCM)"],
+      "alternative": ["Commerce", "Science (PCB)"]
+    },
+    "undergraduate_degrees": [
+      "B.Tech + MS by Research in Computational Linguistics (IIIT Hyderabad)",
+      "B.A. (Hons) Linguistics / English + Python/NLP specialization"
+    ],
+    "entrance_exams": ["UGEE (IIIT Hyderabad)", "CUET-UG (for Linguistics/Languages)"],
+    "institution_eligibility": "Engineering route requires PCM; Linguistics/Humanities route is open to all streams.",
+    "required_skills": ["Linguistic Analysis", "Python & NLP", "Multilingual Sensitivity", "Evaluation Design"],
+    "specializations": ["Indian Language AI (Bhashini)", "Speech Recognition", "Machine Translation", "Conversational AI"],
+    "career_opportunities": ["AI Language Labs", "Bhashini / Digital Public Goods", "Speech & Ed-Tech Companies"],
+    "indian_and_global_scope": "India's linguistic diversity makes Indian-language NLP one of the highest-impact interdisciplinary fields.",
+    "indicative_salary_india": "₹7 LPA – ₹18 LPA depending on technical vs. linguistic track (indicative).",
+    "challenges_and_limitations": "Requires balancing deep curiosity about human grammar with rigorous data/coding workflows.",
+    "alternative_entry_routes": "Study Languages or Psychology in UG, learn Python, and apply for M.Sc/MA Computational Linguistics.",
+    "reality_check": [
+      "You don't need to speak 10 languages—you study the underlying structure of how language works and encode it clearly."
+    ],
+    "roadmap": {
+      "Class 9-10": "Explore how different languages express tense, idioms, and meaning; try basic Python.",
+      "Class 11-12": "Pair Languages/Humanities with Math/CS, or take PCM targeting UGEE/CS+Linguistics.",
+      "Undergraduate": "Build small Indian-language text tools or datasets."
+    },
+    "interest_tags": ["analytical", "tech_systems", "people_communication"],
+    "environment": ["Language & AI Lab", "Research Studio"],
+    "futureme_scenes": [
+      { "id": "nlp_lab", "label": "Multilingual AI Research Lab", "prompt_hint": "modern research lab with speech waveform and multilingual script diagrams on a crisp monitor behind" }
+    ],
+    "sources": ["IIIT Hyderabad CLD Curriculum", "UGC Linguistics Framework"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "sports-analyst",
+    "title": "Sports Data & Performance Analyst",
+    "category": "Interdisciplinary Careers",
+    "short_description": "Use statistics, video tracking, and biomechanics to help athletes and teams win smarter.",
+    "overview": "Sports analysts turn match footage, wearable sensor data, and player stats into tactical game plans for cricket, football, badminton, and Olympic sports.",
+    "day_to_day": [
+      "Tag match video events and analyze opponent tactical patterns",
+      "Build performance dashboards in Python, R, or SQL",
+      "Present concise visual insights to coaches and athletes"
+    ],
+    "required_qualifications": "Class 12 in any stream (Mathematics/Statistics strongly helpful), followed by B.Sc Data Science/Statistics, B.Tech, or Sports Management/Sports Science.",
+    "relevant_subjects": ["Mathematics", "Statistics", "Computer Science", "Physical Education"],
+    "stream_compatibility": {
+      "primary": ["Commerce", "Science (PCM)"],
+      "alternative": ["Humanities / Arts", "Science (PCB)"]
+    },
+    "undergraduate_degrees": [
+      "B.Sc in Statistics / Data Science / Mathematics",
+      "Bachelor's in Sports Science / Sports Management + Analytics skills"
+    ],
+    "entrance_exams": ["CUET-UG", "University Data Science / Sports Science tests"],
+    "institution_eligibility": "Statistics and Data Science programs generally require Class 12 Mathematics.",
+    "required_skills": ["Probability & Statistics", "Python / SQL / Tableau", "Video Tagging Tools", "Sport Tactical IQ"],
+    "specializations": ["Cricket & Franchise Analytics", "Biomechanics & Injury Prevention", "Broadcast Stats & Fan Engagement"],
+    "career_opportunities": ["Franchise Teams (IPL/ISL/PKL)", "Sports Tech Companies (CricViz, DreamSports)", "National Sports Academies"],
+    "indian_and_global_scope": "Rapidly professionalizing across Indian cricket, football, kabaddi, and Olympic training centres.",
+    "indicative_salary_india": "₹4.5 LPA – ₹12 LPA starting; higher at senior franchise/broadcast tech levels (indicative).",
+    "challenges_and_limitations": "Niche market with tight match-day travel schedules and tough entry without real match-analysis projects.",
+    "alternative_entry_routes": "Start publishing thoughtful tactical data threads or open-source cricket/football dashboards while studying Statistics/CS.",
+    "reality_check": [
+      "Watching sports as an analyst means logging thousands of deliveries or passes systematically, not just cheering from the stands."
+    ],
+    "roadmap": {
+      "Class 9-10": "Track school match stats in spreadsheets and look for patterns.",
+      "Class 11-12": "Keep Mathematics strong alongside any stream you enjoy.",
+      "Undergraduate": "Learn Python/SQL, build public sports dashboards, and network with coaches/academies."
+    },
+    "interest_tags": ["analytical", "tech_systems", "business_strategy"],
+    "environment": ["Stadium Analytics Booth", "Sports Science Centre"],
+    "futureme_scenes": [
+      { "id": "sports_booth", "label": "Stadium Performance Analytics Suite", "prompt_hint": "modern stadium analytics booth overlooking a green sports field with clean tactical heatmaps on a laptop, wearing smart athletic blazer" }
+    ],
+    "sources": ["National Sports University Guidelines", "UGC Data Science & Statistics"],
+    "last_verified": "2026-11-15"
+  },
+  {
+    "id": "digital-forensics-specialist",
+    "title": "Digital Forensics & Cyber Investigator",
+    "category": "Interdisciplinary Careers",
+    "short_description": "Investigate cyber incidents, recover digital evidence, and protect systems from attacks.",
+    "overview": "Digital forensics specialists combine computer science, investigative curiosity, and legal evidence standards to trace cybercrime and strengthen digital safety.",
+    "day_to_day": [
+      "Preserve and examine disk images, network logs, and mobile artifacts",
+      "Reconstruct attack timelines without altering digital evidence",
+      "Write clear forensic reports for security teams or legal proceedings"
+    ],
+    "required_qualifications": "Class 12 PCM (for B.Tech CS/Cybersecurity) or Science/Any Stream with Math/CS (for B.Sc Forensic Science / Cybersecurity / BCA).",
+    "relevant_subjects": ["Computer Science", "Mathematics", "Physics", "Legal Studies"],
+    "stream_compatibility": {
+      "primary": ["Science (PCM)", "Science (PCMB)"],
+      "alternative": ["Commerce", "Vocational / Mixed"]
+    },
+    "undergraduate_degrees": [
+      "B.Tech in Computer Science / Cyber Security",
+      "B.Sc / M.Sc in Digital Forensics & Information Security (NFSU — National Forensic Sciences University)"
+    ],
+    "entrance_exams": ["NFAT (National Forensic Sciences University)", "JEE Main", "CUET-UG"],
+    "institution_eligibility": "B.Tech Cyber Security requires PCM; NFSU B.Sc-M.Sc Forensic programs require Science stream.",
+    "required_skills": ["Operating Systems & Networking", "Python & Log Analysis", "Chain-of-Custody Ethics", "Attention to Detail"],
+    "specializations": ["Incident Response (DFIR)", "Mobile & Cloud Forensics", "Financial Cybercrime Investigation"],
+    "career_opportunities": ["CERT-In & Cyber Crime Cells", "Banks & Fintech Security Teams", "Global Cybersecurity Consultancies"],
+    "indian_and_global_scope": "Critical global shortage of skilled incident responders and forensic investigators.",
+    "indicative_salary_india": "₹6 LPA – ₹15 LPA early career (indicative).",
+    "challenges_and_limitations": "High-pressure incident response during security breaches; requires strict ethical integrity.",
+    "alternative_entry_routes": "Start with BCA or B.Sc CS, earn hands-on CTF/forensics skills, and pursue M.Sc Digital Forensics at NFSU.",
+    "reality_check": [
+      "Real cyber forensics isn't neon green movie hacking—it's patient log correlation, memory inspection, and careful legal documentation."
+    ],
+    "roadmap": {
+      "Class 9-10": "Practice ethical cybersecurity puzzles (picoCTF) and learn how networks work.",
+      "Class 11-12": "Take PCM or Science + Computer Science.",
+      "Undergraduate": "Target CS/Cybersecurity or NFSU; learn Linux, networking, and incident forensics."
+    },
+    "interest_tags": ["analytical", "tech_systems", "hands_on"],
+    "environment": ["Cyber Forensics Lab", "Security Operations Centre"],
+    "futureme_scenes": [
+      { "id": "cyber_lab", "label": "Digital Forensics Lab", "prompt_hint": "clean modern cybersecurity forensics lab with network timeline graphs on a dark-framed monitor, wearing smart tech-team jacket" }
+    ],
+    "sources": ["National Forensic Sciences University (NFSU)", "CERT-In & AICTE Cyber Security"],
+    "last_verified": "2026-11-15"
+  }
+]
