@@ -1,0 +1,577 @@
+[
+  {
+    "id": "aerospace-engineer",
+    "career_id": "aerospace-engineer",
+    "title": "Aerospace Engineer",
+    "subtitle": "Propulsion, Aerodynamics & Mission Readiness",
+    "theme": "aerospace",
+    "duration_estimate": "5–7 min",
+    "profession_intro": "Aerospace engineers blend fluid mechanics, structural analysis, avionics, and systems testing to keep aircraft, satellites, and launch vehicles safe under extreme forces.",
+    "workplace_title": "Vikram Flight Dynamics & Mission Test Bay",
+    "workplace_description": "You are part of a 12-person flight systems engineering team preparing an experimental autonomous atmospheric glider and CubeSat deployer for flight qualification. Around you are wind-tunnel telemetry monitors, structural finite-element stress maps, and pre-flight checklist consoles.",
+    "workplace_telemetry": [
+      { "label": "Test Rig", "value": "Subsonic Tunnel · Mach 0.78" },
+      { "label": "Wing Load Margin", "value": "+14.2% Safety Factor" },
+      { "label": "Stage", "value": "Pre-Qualification Review" }
+    ],
+    "reality_scope_notice": "This 3-scenario simulation highlights realistic engineering trade-offs. Real aerospace projects span months of CAD modeling, thermal math, compliance documentation, and cross-team reviews.",
+    "scenarios": [
+      {
+        "id": "aero-1",
+        "step_label": "Scenario 1 · Aerodynamics & Vibration",
+        "situation": "During high-speed wind-tunnel testing at Mach 0.78, strain gauges on the carbon-fiber wing tip show an unexpected 22 Hz flutter oscillation. Adding heavy titanium reinforcement would delay payload mass targets by 4.5 kg.",
+        "question": "How do you investigate and resolve the flutter before flight clearance?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Run a modal frequency + CFD simulation to shift ply orientation and add a small mass-balance tip weight.",
+            "badge": "Balanced Engineering Trade-off",
+            "explanation": "Strong systems choice. Changing composite layup angles alters torsional stiffness with minimal weight penalty, and pairing CFD/structural modeling identifies the exact resonance mechanism rather than guessing.",
+            "trade_off": "Requires 3–4 days of re-analysis and another wind-tunnel validation run."
+          },
+          {
+            "id": "b",
+            "label": "Weld a thick metal bracket across the wing spar right away so it stops flexing.",
+            "badge": "Over-constrained Fix",
+            "explanation": "While brute-force stiffening might suppress flutter locally, adding 4.5 kg unbalances center-of-gravity limits and reduces mission range—a classic trap in weight-critical flight hardware.",
+            "trade_off": "Fast to fabricate, but violates mass budget and introduces new stress concentrations."
+          },
+          {
+            "id": "c",
+            "label": "Keep the hardware unchanged and write a flight-control software filter to ignore the 22 Hz sensor spike.",
+            "badge": "High Safety Risk",
+            "explanation": "Filtering sensor readings does not remove physical structural oscillation! Unchecked aeroelastic flutter can fatigue or snap a wing within seconds in real turbulence.",
+            "trade_off": "Never mask a physical structural resonance solely with software."
+          }
+        ]
+      },
+      {
+        "id": "aero-2",
+        "step_label": "Scenario 2 · Launch Telemetry Decision",
+        "situation": "Four hours before a sounding-rocket piggyback test, a secondary fuel-line pressure sensor reads 6% lower than nominal during cold soak, while the primary sensor reads normal.",
+        "question": "Mission management wants to hold the launch window. What is your engineering recommendation?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Call a brief hold to cross-check sensor calibration curves and inspect connector continuity before committing.",
+            "badge": "Flight-Safety Standard",
+            "explanation": "In aerospace operations, unexplained telemetry discrepancies between redundant sensors are never shrugged off. A disciplined root-cause check—checking temperature drift vs. real leak—prevents catastrophic failures.",
+            "trade_off": "Risks missing today's launch slot if inspection takes longer than 40 minutes."
+          },
+          {
+            "id": "b",
+            "label": "Trust the primary sensor alone and clear launch immediately so the team meets schedule.",
+            "badge": "Schedule-Bias Trap",
+            "explanation": "Assuming the lower reading is 'probably a glitch' without verifying calibration or leak rate is a textbook example of normalization of deviance.",
+            "trade_off": "Preserves schedule today, but creates unacceptable mission-loss risk."
+          },
+          {
+            "id": "c",
+            "label": "Disable the secondary sensor channel so the mission control dashboard stays green.",
+            "badge": "Unsafe Practice",
+            "explanation": "Redundant sensors exist precisely to catch single-point failures. Silencing warnings eliminates diagnostic visibility.",
+            "trade_off": "Breaks flight readiness governance completely."
+          }
+        ]
+      },
+      {
+        "id": "aero-3",
+        "step_label": "Scenario 3 · Thermal & Budget Integration",
+        "situation": "Your CubeSat deployer bracket faces intense thermal cycling (-40°C to +95°C) in orbit. An exotic aerospace alloy solves thermal expansion cleanly but costs 3x your remaining hardware budget.",
+        "question": "How do you move forward?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pair standard space-grade 7075 aluminum with slotted thermal-relief joints and run thermal-vacuum chamber cycling.",
+            "badge": "Resourceful Systems Design",
+            "explanation": "Great engineers solve physics problems with smart geometry as well as materials. Compliant slots absorb differential expansion while staying inside budget and qualification timelines.",
+            "trade_off": "Needs careful machining tolerances and thermal-vacuum testing."
+          },
+          {
+            "id": "b",
+            "label": "Use inexpensive hardware-store steel bolts and skip thermal testing to save time.",
+            "badge": "Qualification Failure",
+            "explanation": "Untested non-space fasteners can gall, outgas, or jam deployer rails in vacuum.",
+            "trade_off": "Could trap a student satellite permanently inside its pod."
+          },
+          {
+            "id": "c",
+            "label": "Request full budget cancellation until the exotic alloy can be imported next year.",
+            "badge": "Over-Perfectionism",
+            "explanation": "Waiting unnecessarily when a well-tested aluminum geometry satisfies safety margins stalls iterative space learning.",
+            "trade_off": "Delays the entire student payload launch by 12 months."
+          }
+        ]
+      }
+    ],
+    "learning_summary": "Aerospace engineering is constant balancing between weight, structural stiffness, thermal physics, cost, and safety verification. Every bold flight relies on patient math, simulations, and disciplined checklists.",
+    "daily_responsibilities": [
+      "Run CAD, structural finite-element (FEA), and aerodynamic CFD simulations",
+      "Interpret wind-tunnel, vibration, and thermal-vacuum telemetry data",
+      "Coordinate mass budgets and safety margins with electronics and manufacturing teams"
+    ],
+    "academic_subjects": ["Physics (Mechanics & Thermodynamics)", "Mathematics (Calculus & Vectors)", "Chemistry", "Computer Science"],
+    "required_skills": ["Applied Physics & Math", "CAD / Simulation Tools", "Systems Engineering", "Safety-First Rigour"],
+    "educational_pathway": "Class 11–12 PCM → JEE Main / Advanced or State CETs → B.Tech in Aerospace or Mechanical Engineering → Specializations or internships with ISRO, DRDO, or private space startups."
+  },
+  {
+    "id": "neuroscientist",
+    "career_id": "neuroscientist",
+    "title": "Neuroscientist",
+    "subtitle": "Brain Circuits, Cognitive Trials & Signal Analysis",
+    "theme": "neuroscience",
+    "duration_estimate": "5–7 min",
+    "profession_intro": "Neuroscientists investigate how neurons, brain networks, sleep, memory, and perception work—combining wet-lab biology, non-invasive brain imaging, and statistical coding.",
+    "workplace_title": "Cognitive & Brain Imaging Research Suite",
+    "workplace_description": "You are assisting a cognitive neuroscience lab studying how bilingual teenagers switch attention between tasks using 64-channel EEG caps and behavioral reaction-time tests.",
+    "workplace_telemetry": [
+      { "label": "Modality", "value": "64-Ch EEG + Task RT" },
+      { "label": "Sample Cohort", "value": "n = 24 Participants" },
+      { "label": "Phase", "value": "Data Integrity & Trial Design" }
+    ],
+    "reality_scope_notice": "This simulation explores scientific reasoning and experimental ethics. Real neuroscience studies also involve ethics board approvals, grant writing, and months of signal preprocessing.",
+    "scenarios": [
+      {
+        "id": "neuro-1",
+        "step_label": "Scenario 1 · Handling Noisy Brain Signals",
+        "situation": "After cleaning your EEG recordings, 3 out of 24 participants show huge gamma-wave spikes right when answering hard questions—supporting your hypothesis! Looking closer, those 3 participants also clenched their jaws heavily during hard trials.",
+        "question": "What should you do with those 3 participants' recordings?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Run Independent Component Analysis (ICA) and EMG muscle-artifact checks, and pre-register objective rejection criteria.",
+            "badge": "Rigorous Science",
+            "explanation": "Jaw clenching creates high-frequency muscle electrical activity (EMG) that mimics brain gamma waves! Checking artifacts objectively protects science from false discoveries.",
+            "trade_off": "Your exciting initial effect may shrink once muscle noise is removed—and that honesty is essential."
+          },
+          {
+            "id": "b",
+            "label": "Keep the 3 spikes because they confirm your hypothesis and make the paper stronger.",
+            "badge": "Confirmation Bias",
+            "explanation": "Presenting muscle movement artifacts as neural breakthroughs fails peer review and misleads clinicians and future researchers.",
+            "trade_off": "Produces irreproducible results."
+          },
+          {
+            "id": "c",
+            "label": "Quietly delete only the trials that contradict your average trend.",
+            "badge": "Data Manipulation",
+            "explanation": "Selective trial deletion ('p-hacking') invalidates statistical conclusions. All exclusion rules must be blind and defined upfront.",
+            "trade_off": "Violates scientific integrity."
+          }
+        ]
+      },
+      {
+        "id": "neuro-2",
+        "step_label": "Scenario 2 · Designing a Fair Experiment",
+        "situation": "You are designing a 45-minute memory experiment for Class 10 volunteers. Half the students take the test right after lunch, and half take it at 8:00 AM.",
+        "question": "How do you stop time-of-day fatigue from biasing your memory comparison?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Counterbalance conditions across morning and afternoon slots and log sleep hours as a covariate.",
+            "badge": "Clean Experimental Control",
+            "explanation": "Randomizing and counterbalancing both groups across time slots ensures alertness differences don't masquerade as a cognitive effect.",
+            "trade_off": "Requires slightly trickier scheduling with school volunteers."
+          },
+          {
+            "id": "b",
+            "label": "Test Group A in the morning and Group B after lunch because it's simpler to schedule.",
+            "badge": "Confounded Design",
+            "explanation": "You won't know whether differences came from your memory task or post-lunch drowsiness!",
+            "trade_off": "Makes the final comparison uninterpretable."
+          },
+          {
+            "id": "c",
+            "label": "Give coffee only to the afternoon students to wake them up.",
+            "badge": "Introduces New Variable",
+            "explanation": "Caffeine alters reaction speed and neural arousal directly, introducing a fresh confounder.",
+            "trade_off": "Distorts physiological baselines."
+          }
+        ]
+      },
+      {
+        "id": "neuro-3",
+        "step_label": "Scenario 3 · Communicating Findings Responsibly",
+        "situation": "Your lab finds a modest 8% reaction-time improvement on a lab puzzle after a 4-week auditory rhythm training task. A media coordinator drafts a headline: 'New Brain Training Cures Exam Stress Permanently!'",
+        "question": "How do you review the press release?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Insist on accurate wording: note the small lab effect, sample size, and that real-world exam stress needs clinical trials.",
+            "badge": "Ethical Science Communication",
+            "explanation": "Responsible neuroscientists explain uncertainty clearly. Overhyped claims hurt public trust and lead students toward unproven commercial 'brain hacks'.",
+            "trade_off": "Less viral headline, far higher scientific credibility."
+          },
+          {
+            "id": "b",
+            "label": "Approve the viral headline to attract extra funding faster.",
+            "badge": "Overclaiming Risk",
+            "explanation": "Exaggerating preliminary lab findings damages credibility with peer scientists and medical regulators.",
+            "trade_off": "Invites backlash when replication studies show modest effects."
+          },
+          {
+            "id": "c",
+            "label": "Refuse to share any summary outside academic journals forever.",
+            "badge": "Missed Outreach",
+            "explanation": "Public engagement matters—just communicate clearly in plain, honest language.",
+            "trade_off": "Limits helpful science literacy."
+          }
+        ]
+      }
+    ],
+    "learning_summary": "Neuroscience is deeply analytical and patient. Success depends as much on experimental controls, Python/statistics signal cleaning, and ethical honesty as on fascination with the human brain.",
+    "daily_responsibilities": [
+      "Design behavioral, EEG, fMRI, or cellular neurobiology experiments",
+      "Clean noisy neural signal datasets using Python, R, or MATLAB",
+      "Write reproducible protocols, ethics approvals, and honest research papers"
+    ],
+    "academic_subjects": ["Biology", "Chemistry", "Mathematics & Statistics", "Psychology", "Physics"],
+    "required_skills": ["Experimental Design", "Statistical Coding", "Critical Skepticism", "Scientific Writing"],
+    "educational_pathway": "Class 11–12 PCB or PCMB → BS-MS at IISERs/IISc (IAT/NEST) or B.Sc Life Sciences / Biotechnology (CUET-UG) → M.Sc / PhD in Neuroscience or Cognitive Science (NBRC, NCBS, IITs)."
+  },
+  {
+    "id": "game-designer",
+    "career_id": "game-designer",
+    "title": "Game Developer",
+    "subtitle": "Gameplay Systems, Playtesting & Real-Time Performance",
+    "theme": "gamedev",
+    "duration_estimate": "5–7 min",
+    "profession_intro": "Game developers blend interactive systems design, player psychology, 3D mathematics, art direction, and real-time programming to build responsive games and simulations.",
+    "workplace_title": "Monsoon Interactive · Playtest & Engine Studio",
+    "workplace_description": "You are a gameplay systems developer working on an action-adventure game inspired by Indian coastal folklore, targeting mid-range laptops and Android devices at 60 frames per second.",
+    "workplace_telemetry": [
+      { "label": "Target Frame Budget", "value": "16.6 ms (60 FPS)" },
+      { "label": "Build Milestone", "value": "Vertical Slice Playtest" },
+      { "label": "Engine", "value": "Unity / C# + Shader Profiler" }
+    ],
+    "reality_scope_notice": "This simulation captures core gameplay and optimization decisions. Real game development also includes weeks of debugging edge cases, asset pipelines, audio polish, and scope discipline.",
+    "scenarios": [
+      {
+        "id": "game-1",
+        "step_label": "Scenario 1 · Fixing Frustrating Boss Combat",
+        "situation": "During Friday playtesting, 8 out of 10 new players quit during Level 2's boss fight. Watch recordings show they don't realize when the boss is about to charge—getting hit feels random and unfair.",
+        "question": "How do you improve the fight without making it boring?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Add a clear 0.7s visual glow + audio wind-up cue before the charge, and slightly widen the dodge window.",
+            "badge": "Player-Centered Design",
+            "explanation": "Players love tough challenges when failures feel fair and readable! Telegraphing attacks teaches mastery instead of punishing players blindly.",
+            "trade_off": "Requires coordinated animation, VFX, and audio tuning."
+          },
+          {
+            "id": "b",
+            "label": "Cut the boss's health by 75% so everyone wins on the first try without dodging.",
+            "badge": "Removes Tension",
+            "explanation": "Over-nerfing removes the satisfaction of learning mechanics.",
+            "trade_off": "Makes the climax forgettable."
+          },
+          {
+            "id": "c",
+            "label": "Blame players for not reading the text tutorial popup and leave the boss unchanged.",
+            "badge": "Designer Blindspot",
+            "explanation": "If 80% of playtesters miss a cue, the feedback inside gameplay—not the player—is broken.",
+            "trade_off": "High early player drop-off."
+          }
+        ]
+      },
+      {
+        "id": "game-2",
+        "step_label": "Scenario 2 · Solving a 28 FPS Frame Drop",
+        "situation": "Your coastal market level runs smoothly on your studio PC, but drops to 28 FPS on mid-range mobile GPUs. The profiler shows 1,800 separate draw calls from unbatched market stalls and high-poly ropes.",
+        "question": "What optimization step tackles the real bottleneck?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Batch static market meshes, add LOD (Level-of-Detail) models for distant props, and bake static shadows.",
+            "badge": "Profiler-Driven Fix",
+            "explanation": "Targeting the actual profiler bottleneck (draw calls and vertex density) boosts performance dramatically while preserving your artistic mood!",
+            "trade_off": "Takes 2 days of technical art cleanup."
+          },
+          {
+            "id": "b",
+            "label": "Delete all background stalls and turn off lighting so the level becomes an empty grey box.",
+            "badge": "Harms Art Direction",
+            "explanation": "Blindly stripping atmosphere hurts identity when smart batching and LODs solve the GPU draw-call cost cleanly.",
+            "trade_off": "Level loses visual charm."
+          },
+          {
+            "id": "c",
+            "label": "Ignore mobile performance and tell players to buy flagship phones.",
+            "badge": "Ignores Real Audience",
+            "explanation": "In India's huge mobile market, mid-range hardware optimization decides whether people can actually play your game.",
+            "trade_off": "Cuts out most potential players."
+          }
+        ]
+      },
+      {
+        "id": "game-3",
+        "step_label": "Scenario 3 · Scope vs. Polish",
+        "situation": "Two weeks before your showcase demo, a brand-new potion-crafting mini-game is only 40% done and introduces 12 inventory crash bugs, while your core exploration + combat loop is nearly spotless.",
+        "question": "What call do you make with your team?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Temporarily cut the unfinished crafting menu from the demo and spend two weeks polishing core combat, audio, and bug fixes.",
+            "badge": "Smart Scope Discipline",
+            "explanation": "Experienced game directors protect the core player loop. One polished 10-minute experience beats 3 broken half-finished systems every time.",
+            "trade_off": "Hard to shelve work you liked, even temporarily."
+          },
+          {
+            "id": "b",
+            "label": "Force 14-hour crunch nights to cram the buggy crafting system into the demo anyway.",
+            "badge": "Burnout & Crash Risk",
+            "explanation": "Last-minute unpolished features frequently break core saves during live demos.",
+            "trade_off": "High risk of demo crash and exhausted team."
+          },
+          {
+            "id": "c",
+            "label": "Start building an online multiplayer mode from scratch in the remaining two weeks.",
+            "badge": "Scope Explosion",
+            "explanation": "Adding networked state sync in 14 days derails the entire project.",
+            "trade_off": "Guaranteed missed milestone."
+          }
+        ]
+      }
+    ],
+    "learning_summary": "Making games is very different from playing them: it demands profiler math, player empathy, playtest humility, and disciplined scope control.",
+    "daily_responsibilities": [
+      "Prototype gameplay mechanics and combat/movement feel in C# / C++",
+      "Run playtests, observe player confusion silently, and tune parameters",
+      "Profile frame budgets, memory usage, and asset optimization"
+    ],
+    "academic_subjects": ["Computer Science", "Mathematics (Vectors & Matrices)", "Physics", "Visual Arts", "English"],
+    "required_skills": ["Game Engine Programming", "Playtest Iteration", "3D Math & Physics", "Scope Management"],
+    "educational_pathway": "Two routes: (1) Class 11–12 PCM + CS → B.Tech CS/IT + shipped game-jam portfolio, OR (2) Any Stream → UCEED / NID DAT → B.Des in Game & Interactive Design."
+  },
+  {
+    "id": "architect",
+    "career_id": "architect",
+    "title": "Architect",
+    "subtitle": "Climate-Responsive Spaces, Structural Grids & Civic Design",
+    "theme": "architecture",
+    "duration_estimate": "5–7 min",
+    "profession_intro": "Architects unite spatial beauty, passive climate science, structural logic, building codes, and budget reality to design spaces where communities thrive.",
+    "workplace_title": "Surya Civic Architecture & Urban Studio",
+    "workplace_description": "You are designing a public neighbourhood library and reading courtyard in a hot, monsoon-prone Indian city. Physical timber scale models, sun-path diagrams, and municipal setbacks cover your drafting table.",
+    "workplace_telemetry": [
+      { "label": "Climate Zone", "value": "Hot-Dry + Heavy Monsoon" },
+      { "label": "Site Constraint", "value": "35% Ground Coverage Cap" },
+      { "label": "Phase", "value": "Schematic & Passive Systems" }
+    ],
+    "reality_scope_notice": "This simulation focuses on climate, site drainage, and structural budgeting. Real architecture spans 5-year studio training, MEP coordination, municipal approvals, and site supervision.",
+    "scenarios": [
+      {
+        "id": "arch-1",
+        "step_label": "Scenario 1 · West Sun vs. Glass Aesthetics",
+        "situation": "A donor loves sleek airport-style glass buildings and asks for an unshaded floor-to-ceiling glass facade facing direct west afternoon sun. Solar modelling shows indoor cooling bills will triple.",
+        "question": "How do you respond as the architect?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Propose recessed daylight glazing paired with deep terracotta jaali screens and shaded reading verandas, backed by energy numbers.",
+            "badge": "Climate-Responsive Design",
+            "explanation": "Great Indian architecture balances light, identity, and thermal comfort! Showing cooling-cost savings alongside 3D daylight renders wins clients over constructively.",
+            "trade_off": "Takes extra facade detailing to keep views open without glare."
+          },
+          {
+            "id": "b",
+            "label": "Build the unshaded all-glass west wall exactly as requested to avoid difficult client conversations.",
+            "badge": "Energy & Comfort Failure",
+            "explanation": "Unshaded west glass creates brutal greenhouse heat and screen glare inside a public library, leaving the city stuck with massive electricity bills.",
+            "trade_off": "Visually trendy initially, uncomfortable daily."
+          },
+          {
+            "id": "c",
+            "label": "Replace the entire west wall with solid concrete and zero windows anywhere.",
+            "badge": "Lost Daylight Quality",
+            "explanation": "Eliminating daylight altogether forces artificial lights on all day and disconnects readers from the courtyard.",
+            "trade_off": "Feels bunker-like."
+          }
+        ]
+      },
+      {
+        "id": "arch-2",
+        "step_label": "Scenario 2 · Monsoon Site Drainage",
+        "situation": "Hydrology survey maps show your plot sits at the low corner of the street and floods 30 cm deep during intense July cloudbursts—right where an early plan placed rare book storage in a basement.",
+        "question": "How do you adapt the building section?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Eliminate the basement archive, raise the plinth 75 cm, and turn the low zone into a bioswale rainwater-harvesting garden.",
+            "badge": "Resilient Site Planning",
+            "explanation": "Working WITH monsoon water rather than fighting it protects priceless books permanently and recharges groundwater cleanly.",
+            "trade_off": "Requires rearranging ground-floor space allocation and accessible ramps."
+          },
+          {
+            "id": "b",
+            "label": "Keep the basement archive and rely on a single electric sump pump.",
+            "badge": "Single-Point Failure",
+            "explanation": "Power outages frequently coincide with severe monsoon storms—putting rare archives below flood grade is a huge liability.",
+            "trade_off": "High flood-damage risk."
+          },
+          {
+            "id": "c",
+            "label": "Pave 100% of the open plot in concrete to push rainwater onto the public road.",
+            "badge": "Worsens Urban Flooding",
+            "explanation": "Impervious concrete increases street runoff and violates sustainable stormwater norms.",
+            "trade_off": "Harms surrounding neighbourhood."
+          }
+        ]
+      },
+      {
+        "id": "arch-3",
+        "step_label": "Scenario 3 · Structural Span Overrun",
+        "situation": "Your dramatic 18-meter column-free reading hall requires custom heavy steel trusses that push construction cost 28% above the public budget.",
+        "question": "How do you collaborate with the structural engineer?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Introduce an expressive rhythmic 6-meter structural grid using local stone/RCC columns and natural timber-steel hybrid roof bays.",
+            "badge": "Disciplined Spatial Craft",
+            "explanation": "Constraints often elevate design! A calm rhythmic column grid defines intimate reading alcoves while cutting structural steel costs dramatically.",
+            "trade_off": "Adjusts completely open floor span into organized bays."
+          },
+          {
+            "id": "b",
+            "label": "Trim reinforcement steel thickness below safety code to keep the 18-meter span cheap.",
+            "badge": "Illegal & Unsafe",
+            "explanation": "Never compromise structural safety factors for aesthetic spans.",
+            "trade_off": "Violates National Building Code and endangers lives."
+          },
+          {
+            "id": "c",
+            "label": "Keep the expensive steel truss and hope the municipal grant doubles later.",
+            "badge": "Stalled Project",
+            "explanation": "Designing unbuildable buildings often leaves civic projects stalled halfway.",
+            "trade_off": "Project risks cancellation."
+          }
+        ]
+      }
+    ],
+    "learning_summary": "Architecture is far more than sketching pretty exteriors: it is thermal physics, hydrology, accessible circulation, structural collaboration, and budget stewardship.",
+    "daily_responsibilities": [
+      "Analyze sun paths, wind ventilation, site contours, and municipal codes",
+      "Build physical scale models and 3D BIM/CAD construction drawings",
+      "Coordinate structural, plumbing, electrical, and landscape teams on site"
+    ],
+    "academic_subjects": ["Mathematics", "Physics", "Chemistry", "Visual Arts", "Geography"],
+    "required_skills": ["Spatial & Climate Thinking", "Hand Sketching & BIM/CAD", "Building Codes & Budgeting", "Cross-Team Coordination"],
+    "educational_pathway": "Class 11–12 PCM (mandatory per Council of Architecture norms) → NATA or JEE Main Paper 2 → 5-year B.Arch degree → COA Registration."
+  },
+  {
+    "id": "digital-forensics-specialist",
+    "career_id": "digital-forensics-specialist",
+    "title": "Forensic Scientist",
+    "subtitle": "Digital Evidence, Chain-of-Custody & Incident Reconstruction",
+    "theme": "forensics",
+    "duration_estimate": "5–7 min",
+    "profession_intro": "Forensic investigators combine computer systems knowledge, scientific evidence preservation, and legal discipline to reconstruct cyber incidents and digital crimes without contaminating proof.",
+    "workplace_title": "CERT-Style Digital Forensics & Evidence Lab",
+    "workplace_description": "A regional clinic's patient appointment server started encrypting records at 1:40 AM. You have been called in to preserve volatile evidence, reconstruct the attack timeline, and prepare an audit-ready report.",
+    "workplace_telemetry": [
+      { "label": "Incident Severity", "value": "Priority 1 · Healthcare Server" },
+      { "label": "Chain of Custody", "value": "SHA-256 Hash Verified" },
+      { "label": "Phase", "value": "Evidence Acquisition & Triage" }
+    ],
+    "reality_scope_notice": "This simulation focuses on digital forensics and evidence standards. Forensic science also includes chemical, biological, and ballistics disciplines in physical crime labs.",
+    "scenarios": [
+      {
+        "id": "forensic-1",
+        "step_label": "Scenario 1 · First 5 Minutes on Scene",
+        "situation": "The clinic IT assistant reaches for the power switch to hard-reboot the compromised server, hoping the encryption process stops. Network alerts show active unusual outbound traffic.",
+        "question": "What immediate instruction do you give before touching the server?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Disconnect the network cable to contain spread, capture live RAM/volatile memory first, and then image the disk via a hardware write-blocker.",
+            "badge": "Golden Forensics Protocol",
+            "explanation": "Unplugging power wipes volatile RAM (which often holds active encryption keys, running malware, and network sockets)! Isolating network + acquiring RAM + write-blocking preserves both containment and evidence.",
+            "trade_off": "Takes 20–30 minutes of careful acquisition before restoring backups."
+          },
+          {
+            "id": "b",
+            "label": "Pull the power plug immediately so nothing remains in memory.",
+            "badge": "Destroys Volatile Evidence",
+            "explanation": "Hard power-off erases in-memory artifacts and keys that might have helped decrypt clinic records or identify the entry point.",
+            "trade_off": "Permanently loses critical forensic clues."
+          },
+          {
+            "id": "c",
+            "label": "Log directly into the infected server as Administrator and run random cleanup tools on the live drive.",
+            "badge": "Contaminates Evidence",
+            "explanation": "Modifying files on the original disk alters timestamps and hashes, potentially invalidating legal admissibility.",
+            "trade_off": "Breaks chain of custody."
+          }
+        ]
+      },
+      {
+        "id": "forensic-2",
+        "step_label": "Scenario 2 · Timeline Correlation",
+        "situation": "Your firewall logs show a suspicious remote login at 19:50 UTC, while a local Windows event log shows a script running at 01:20 IST. A colleague thinks these are two separate attacks 5 hours apart.",
+        "question": "How do you reconcile the apparent 5.5-hour gap?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Normalize all log sources to UTC (+05:30 IST offset check) and verify NTP clock drift across servers.",
+            "badge": "Disciplined Timeline Analysis",
+            "explanation": "19:50 UTC IS 01:20 IST! Timezone mismatches and clock skew are among the biggest pitfalls in forensic reconstruction. Normalizing to UTC reveals one unified sequence.",
+            "trade_off": "Requires verifying timezone metadata on every device."
+          },
+          {
+            "id": "b",
+            "label": "Report two independent attacks without checking timezone settings.",
+            "badge": "False Attribution",
+            "explanation": "Misreading UTC vs. IST distorts the entire incident narrative.",
+            "trade_off": "Sends investigators chasing phantom suspects."
+          },
+          {
+            "id": "c",
+            "label": "Edit the timestamps inside the raw evidence log copy so they match.",
+            "badge": "Evidence Tampering",
+            "explanation": "Never alter raw evidence files! Build a separate normalized timeline spreadsheet referencing original immutable hashes.",
+            "trade_off": "Invalidates forensic integrity."
+          }
+        ]
+      },
+      {
+        "id": "forensic-3",
+        "step_label": "Scenario 3 · Legal & Certainty Boundaries",
+        "situation": "You trace the attack IP to a residential router in another city, and find a reused password on a former vendor's laptop. Police ask if you can testify 'with 100% certainty' that the vendor personally typed the command.",
+        "question": "How do you phrase your formal forensic conclusion?",
+        "options": [
+          {
+            "id": "a",
+            "label": "State strictly what the artifacts prove: the vendor account credentials and IP were used, while noting technical possibilities like credential theft or shared access.",
+            "badge": "Scientific Objectivity",
+            "explanation": "Forensic scientists testify to physical/digital artifacts, NOT unspoken human intent. Precision protects justice from wrongful attribution.",
+            "trade_off": "Measured phrasing takes discipline under questioning."
+          },
+          {
+            "id": "b",
+            "label": "State 100% certainty that the vendor is guilty to wrap up the case quickly.",
+            "badge": "Exceeds Evidence",
+            "explanation": "Overstating certainty beyond digital proof violates scientific ethics and collapses under cross-examination.",
+            "trade_off": "Risks wrongful accusation."
+          },
+          {
+            "id": "c",
+            "label": "Refuse to submit any findings because digital logs aren't physical fingerprints.",
+            "badge": "Overly Passive",
+            "explanation": "Verified hashed digital artifacts are strong, court-admissible evidence when reported accurately within their bounds.",
+            "trade_off": "Withholds valid investigative leads."
+          }
+        ]
+      }
+    ],
+    "learning_summary": "Forensic science is built on patience, chain-of-custody hashes, timezone precision, and strict honesty about what evidence proves versus what it merely suggests.",
+    "daily_responsibilities": [
+      "Acquire bit-for-bit forensic images using write-blockers and SHA-256 verification",
+      "Correlate operating system, network, and cloud logs in normalized UTC timelines",
+      "Document findings objectively for incident response teams or legal courts"
+    ],
+    "academic_subjects": ["Computer Science", "Mathematics", "Physics / Chemistry (for physical forensics)", "Legal Studies"],
+    "required_skills": ["Operating Systems & Networks", "Log & Memory Analysis", "Chain-of-Custody Ethics", "Objective Report Writing"],
+    "educational_pathway": "Class 11–12 PCM or Science+CS → B.Tech CS/Cybersecurity or B.Sc-M.Sc Digital Forensics at National Forensic Sciences University (NFAT) / B.Sc Forensic Science (CUET-UG)."
+  }
+]
