@@ -1,5 +1,7 @@
-export const API_BASE_URL =
-  process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000";
+// In Vercel Services mode (and `vercel dev`), requests use same-origin paths
+// routed via vercel.json rewrites (or Next.js BACKEND_URL server proxy).
+// Only set NEXT_PUBLIC_API_URL when running frontend & backend standalone on separate ports.
+export const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "";
 
 export class ApiError extends Error {
   status: number;
